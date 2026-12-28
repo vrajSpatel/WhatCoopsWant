@@ -1,0 +1,801 @@
+role_group,skill,category,postings,total_postings,pct,company_pct
+All roles,Python,languages,115,245,46.9,54.2
+All roles,Communication,soft skills,72,245,29.4,41.1
+All roles,SQL,languages,55,245,22.4,32.7
+All roles,Automation,practices,46,245,18.8,26.2
+All roles,Teamwork,soft skills,45,245,18.4,30.8
+All roles,Machine learning,ai,43,245,17.6,23.4
+All roles,Git,practices,42,245,17.1,27.1
+All roles,Java,languages,39,245,15.9,24.3
+All roles,APIs,practices,33,245,13.5,20.6
+All roles,Technical documentation,practices,33,245,13.5,20.6
+All roles,AI agents,ai,31,245,12.7,20.6
+All roles,ETL and pipelines,data,31,245,12.7,17.8
+All roles,Dashboards and reporting,data,30,245,12.2,17.8
+All roles,AWS,cloud,29,245,11.8,17.8
+All roles,Analytical thinking,soft skills,29,245,11.8,16.8
+All roles,LLMs,ai,29,245,11.8,17.8
+All roles,Curiosity and learning,soft skills,28,245,11.4,23.4
+All roles,JavaScript,languages,28,245,11.4,20.6
+All roles,Troubleshooting,practices,28,245,11.4,19.6
+All roles,Back-end development,practices,27,245,11.0,22.4
+All roles,Problem solving,soft skills,27,245,11.0,21.5
+All roles,C++,languages,26,245,10.6,20.6
+All roles,Excel,data,26,245,10.6,10.3
+All roles,Requirements gathering,practices,26,245,10.6,9.3
+All roles,Code review,practices,25,245,10.2,19.6
+All roles,Agile,practices,24,245,9.8,15.0
+All roles,Microsoft 365,practices,24,245,9.8,15.0
+All roles,Cloud (general),cloud,23,245,9.4,18.7
+All roles,Data analysis,data,23,245,9.4,15.0
+All roles,CI/CD,cloud,22,245,9.0,15.0
+All roles,Linux,cloud,21,245,8.6,16.8
+All roles,Power BI,data,21,245,8.6,12.1
+All roles,Debugging,testing,20,245,8.2,15.0
+All roles,Initiative,soft skills,19,245,7.8,15.0
+All roles,Stakeholder management,soft skills,19,245,7.8,9.3
+All roles,Front-end development,practices,18,245,7.3,13.1
+All roles,TypeScript,languages,18,245,7.3,15.0
+All roles,React,frameworks,17,245,6.9,12.1
+All roles,Adaptability,soft skills,16,245,6.5,11.2
+All roles,Azure,cloud,16,245,6.5,12.1
+All roles,Data quality,data,16,245,6.5,10.3
+All roles,Data structures and algorithms,practices,16,245,6.5,11.2
+All roles,PyTorch,ai,16,245,6.5,6.5
+All roles,SDLC,practices,16,245,6.5,6.5
+All roles,C#,languages,15,245,6.1,10.3
+All roles,Full-stack development,practices,15,245,6.1,10.3
+All roles,Generative AI,ai,15,245,6.1,13.1
+All roles,Research,practices,15,245,6.1,7.5
+All roles,Data visualization,data,14,245,5.7,8.4
+All roles,Go,languages,14,245,5.7,9.3
+All roles,PowerPoint,practices,14,245,5.7,5.6
+All roles,R,languages,14,245,5.7,9.3
+All roles,Robotics,ai,14,245,5.7,7.5
+All roles,Tableau,data,14,245,5.7,3.7
+All roles,QA testing,testing,13,245,5.3,10.3
+All roles,Statistics,data,13,245,5.3,10.3
+All roles,Web development,practices,13,245,5.3,9.3
+All roles,Microservices,practices,12,245,4.9,5.6
+All roles,Process improvement,practices,12,245,4.9,9.3
+All roles,Attention to detail,soft skills,11,245,4.5,8.4
+All roles,Automated testing,testing,11,245,4.5,9.3
+All roles,Cybersecurity,practices,11,245,4.5,10.3
+All roles,System design,practices,11,245,4.5,7.5
+All roles,Technical support,practices,11,245,4.5,9.3
+All roles,Test plans,testing,11,245,4.5,5.6
+All roles,Windows,cloud,11,245,4.5,10.3
+All roles,.NET,frameworks,10,245,4.1,9.3
+All roles,AI coding tools,ai,10,245,4.1,9.3
+All roles,Deep learning,ai,10,245,4.1,5.6
+All roles,Docker,cloud,10,245,4.1,9.3
+All roles,Identity and access,practices,10,245,4.1,6.5
+All roles,Kubernetes,cloud,10,245,4.1,8.4
+All roles,Monitoring,cloud,10,245,4.1,6.5
+All roles,Object-oriented programming,practices,10,245,4.1,8.4
+All roles,Computer vision,ai,9,245,3.7,6.5
+All roles,DevOps,cloud,9,245,3.7,8.4
+All roles,French,soft skills,9,245,3.7,8.4
+All roles,Model evaluation,ai,9,245,3.7,8.4
+All roles,Business intelligence,data,8,245,3.3,5.6
+All roles,Data cleaning,data,8,245,3.3,3.7
+All roles,Data modelling,data,8,245,3.3,6.5
+All roles,Leadership,soft skills,8,245,3.3,4.7
+All roles,Mobile development,practices,8,245,3.3,6.5
+All roles,REST APIs,practices,8,245,3.3,6.5
+All roles,Reinforcement learning,ai,8,245,3.3,2.8
+All roles,Bash,languages,7,245,2.9,6.5
+All roles,Containers,cloud,7,245,2.9,6.5
+All roles,Customer service,soft skills,7,245,2.9,5.6
+All roles,Data warehousing,data,7,245,2.9,2.8
+All roles,Distributed systems,cloud,7,245,2.9,6.5
+All roles,Finance knowledge,practices,7,245,2.9,4.7
+All roles,Node.js,frameworks,7,245,2.9,3.7
+All roles,PostgreSQL,data,7,245,2.9,5.6
+All roles,RAG,ai,7,245,2.9,6.5
+All roles,Risk management,practices,7,245,2.9,4.7
+All roles,Unit testing,testing,7,245,2.9,4.7
+All roles,VBA,languages,7,245,2.9,3.7
+All roles,C,languages,6,245,2.4,5.6
+All roles,Compliance,practices,6,245,2.4,5.6
+All roles,Embedded systems,practices,6,245,2.4,5.6
+All roles,Google Cloud,cloud,6,245,2.4,5.6
+All roles,HTML,languages,6,245,2.4,4.7
+All roles,Integration testing,testing,6,245,2.4,5.6
+All roles,Jenkins,cloud,6,245,2.4,0.9
+All roles,Kotlin,languages,6,245,2.4,5.6
+All roles,LangChain,ai,6,245,2.4,5.6
+All roles,NLP,ai,6,245,2.4,4.7
+All roles,Organization,soft skills,6,245,2.4,5.6
+All roles,Prompt engineering,ai,6,245,2.4,4.7
+All roles,Rust,languages,6,245,2.4,5.6
+All roles,SharePoint,frameworks,6,245,2.4,4.7
+All roles,Spark,data,6,245,2.4,5.6
+All roles,UI/UX design,practices,6,245,2.4,5.6
+All roles,scikit-learn,ai,6,245,2.4,4.7
+All roles,Android development,frameworks,5,245,2.0,4.7
+All roles,Angular,frameworks,5,245,2.0,3.7
+All roles,CSS,languages,5,245,2.0,3.7
+All roles,Hadoop,data,5,245,2.0,1.9
+All roles,Model Context Protocol,ai,5,245,2.0,4.7
+All roles,Networking,cloud,5,245,2.0,3.7
+All roles,Project management,practices,5,245,2.0,3.7
+All roles,Relational databases,data,5,245,2.0,3.7
+All roles,SAS,languages,5,245,2.0,2.8
+All roles,Scala,languages,5,245,2.0,2.8
+All roles,Snowflake,data,5,245,2.0,3.7
+All roles,TensorFlow,ai,5,245,2.0,3.7
+All roles,Vue,frameworks,5,245,2.0,4.7
+All roles,iOS development,frameworks,5,245,2.0,4.7
+All roles,pandas,data,5,245,2.0,4.7
+All roles,CUDA and GPU,ai,4,245,1.6,1.9
+All roles,Databricks,data,4,245,1.6,3.7
+All roles,Fine-tuning,ai,4,245,1.6,2.8
+All roles,Forecasting,data,4,245,1.6,3.7
+All roles,Infrastructure as code,cloud,4,245,1.6,3.7
+All roles,Jira,practices,4,245,1.6,3.7
+All roles,MySQL,data,4,245,1.6,3.7
+All roles,PowerShell,languages,4,245,1.6,3.7
+All roles,SAP,frameworks,4,245,1.6,1.9
+All roles,SQL Server,data,4,245,1.6,2.8
+All roles,Simulation,practices,4,245,1.6,3.7
+All roles,Transformers,ai,4,245,1.6,2.8
+All roles,UiPath and RPA,frameworks,4,245,1.6,2.8
+All roles,ITIL,practices,3,245,1.2,1.9
+All roles,Kafka,data,3,245,1.2,2.8
+All roles,Next.js,frameworks,3,245,1.2,2.8
+All roles,NumPy,data,3,245,1.2,2.8
+All roles,Oracle,data,3,245,1.2,2.8
+All roles,Redis,data,3,245,1.2,2.8
+All roles,Ruby,languages,3,245,1.2,2.8
+All roles,Salesforce,frameworks,3,245,1.2,1.9
+All roles,ServiceNow,frameworks,3,245,1.2,2.8
+All roles,Swift,languages,3,245,1.2,2.8
+All roles,User acceptance testing,testing,3,245,1.2,2.8
+All roles,A/B testing,data,2,245,0.8,1.9
+All roles,Data governance,data,2,245,0.8,1.9
+All roles,Hugging Face,ai,2,245,0.8,1.9
+All roles,MATLAB,languages,2,245,0.8,1.9
+All roles,NoSQL,data,2,245,0.8,1.9
+All roles,Power Apps,frameworks,2,245,0.8,1.9
+All roles,Qt,frameworks,2,245,0.8,1.9
+All roles,Selenium,testing,2,245,0.8,1.9
+All roles,Serverless,cloud,2,245,0.8,0.9
+All roles,Speech AI,ai,2,245,0.8,1.9
+All roles,Spring,frameworks,2,245,0.8,1.9
+All roles,Tailwind CSS,frameworks,2,245,0.8,1.9
+All roles,Terraform,cloud,2,245,0.8,1.9
+All roles,Unity,frameworks,2,245,0.8,1.9
+All roles,Virtualization,cloud,2,245,0.8,1.9
+All roles,dbt,data,2,245,0.8,1.9
+All roles,ABAP,languages,1,245,0.4,0.9
+All roles,Confluence,practices,1,245,0.4,0.9
+All roles,Django,frameworks,1,245,0.4,0.9
+All roles,Flask,frameworks,1,245,0.4,0.9
+All roles,GIS,data,1,245,0.4,0.9
+All roles,GraphQL,languages,1,245,0.4,0.9
+All roles,JUnit,testing,1,245,0.4,0.9
+All roles,Jest,testing,1,245,0.4,0.9
+All roles,Looker,data,1,245,0.4,0.9
+All roles,MLOps,ai,1,245,0.4,0.9
+All roles,Matplotlib,data,1,245,0.4,0.9
+All roles,Microsoft Copilot,ai,1,245,0.4,0.9
+All roles,PHP,languages,1,245,0.4,0.9
+All roles,Performance testing,testing,1,245,0.4,0.9
+All roles,Plotly,data,1,245,0.4,0.9
+All roles,Power Automate,frameworks,1,245,0.4,0.9
+All roles,Power Platform,frameworks,1,245,0.4,0.9
+All roles,Qlik,data,1,245,0.4,0.9
+All roles,ROS,frameworks,1,245,0.4,0.9
+All roles,React Native,frameworks,1,245,0.4,0.9
+All roles,Seaborn,data,1,245,0.4,0.9
+All roles,Security monitoring,practices,1,245,0.4,0.9
+All roles,Teradata,data,1,245,0.4,0.9
+All roles,Unreal Engine,frameworks,1,245,0.4,0.9
+All roles,WebGL and 3D graphics,frameworks,1,245,0.4,0.9
+All roles,pytest,testing,1,245,0.4,0.9
+Business and Product,Requirements gathering,practices,10,17,58.8,66.7
+Business and Product,Communication,soft skills,7,17,41.2,55.6
+Business and Product,Stakeholder management,soft skills,7,17,41.2,44.4
+Business and Product,Agile,practices,6,17,35.3,33.3
+Business and Product,Data analysis,data,5,17,29.4,22.2
+Business and Product,Technical documentation,practices,5,17,29.4,44.4
+Business and Product,Test plans,testing,5,17,29.4,33.3
+Business and Product,Dashboards and reporting,data,4,17,23.5,33.3
+Business and Product,Microsoft 365,practices,3,17,17.6,33.3
+Business and Product,User acceptance testing,testing,3,17,17.6,33.3
+Business and Product,Analytical thinking,soft skills,2,17,11.8,22.2
+Business and Product,Automation,practices,2,17,11.8,22.2
+Business and Product,Compliance,practices,2,17,11.8,22.2
+Business and Product,Curiosity and learning,soft skills,2,17,11.8,22.2
+Business and Product,Data visualization,data,2,17,11.8,22.2
+Business and Product,Jira,practices,2,17,11.8,22.2
+Business and Product,Problem solving,soft skills,2,17,11.8,22.2
+Business and Product,Process improvement,practices,2,17,11.8,22.2
+Business and Product,Python,languages,2,17,11.8,22.2
+Business and Product,SQL,languages,2,17,11.8,22.2
+Business and Product,AI agents,ai,1,17,5.9,11.1
+Business and Product,Business intelligence,data,1,17,5.9,11.1
+Business and Product,Data cleaning,data,1,17,5.9,11.1
+Business and Product,Data quality,data,1,17,5.9,11.1
+Business and Product,Excel,data,1,17,5.9,11.1
+Business and Product,Finance knowledge,practices,1,17,5.9,11.1
+Business and Product,Forecasting,data,1,17,5.9,11.1
+Business and Product,Initiative,soft skills,1,17,5.9,11.1
+Business and Product,JavaScript,languages,1,17,5.9,11.1
+Business and Product,LangChain,ai,1,17,5.9,11.1
+Business and Product,Oracle,data,1,17,5.9,11.1
+Business and Product,PowerPoint,practices,1,17,5.9,11.1
+Business and Product,QA testing,testing,1,17,5.9,11.1
+Business and Product,SDLC,practices,1,17,5.9,11.1
+Business and Product,Technical support,practices,1,17,5.9,11.1
+Business and Product,Troubleshooting,practices,1,17,5.9,11.1
+Business and Product,UiPath and RPA,frameworks,1,17,5.9,11.1
+Business and Product,Unit testing,testing,1,17,5.9,11.1
+Data Analytics,SQL,languages,19,33,57.6,52.9
+Data Analytics,Dashboards and reporting,data,15,33,45.5,52.9
+Data Analytics,Excel,data,15,33,45.5,52.9
+Data Analytics,Power BI,data,14,33,42.4,52.9
+Data Analytics,Python,languages,14,33,42.4,29.4
+Data Analytics,Tableau,data,11,33,33.3,23.5
+Data Analytics,Data analysis,data,9,33,27.3,47.1
+Data Analytics,Data quality,data,8,33,24.2,29.4
+Data Analytics,ETL and pipelines,data,8,33,24.2,17.6
+Data Analytics,Automation,practices,7,33,21.2,17.6
+Data Analytics,Business intelligence,data,6,33,18.2,23.5
+Data Analytics,Data cleaning,data,6,33,18.2,23.5
+Data Analytics,Microsoft 365,practices,6,33,18.2,23.5
+Data Analytics,PowerPoint,practices,6,33,18.2,17.6
+Data Analytics,R,languages,6,33,18.2,23.5
+Data Analytics,Analytical thinking,soft skills,5,33,15.2,29.4
+Data Analytics,Attention to detail,soft skills,5,33,15.2,29.4
+Data Analytics,Communication,soft skills,5,33,15.2,11.8
+Data Analytics,Data visualization,data,5,33,15.2,17.6
+Data Analytics,Teamwork,soft skills,5,33,15.2,29.4
+Data Analytics,Data warehousing,data,4,33,12.1,5.9
+Data Analytics,French,soft skills,4,33,12.1,23.5
+Data Analytics,Process improvement,practices,4,33,12.1,17.6
+Data Analytics,Technical documentation,practices,4,33,12.1,23.5
+Data Analytics,Machine learning,ai,3,33,9.1,11.8
+Data Analytics,Requirements gathering,practices,3,33,9.1,17.6
+Data Analytics,SAS,languages,3,33,9.1,11.8
+Data Analytics,Stakeholder management,soft skills,3,33,9.1,11.8
+Data Analytics,Statistics,data,3,33,9.1,17.6
+Data Analytics,AWS,cloud,2,33,6.1,5.9
+Data Analytics,Agile,practices,2,33,6.1,5.9
+Data Analytics,Data modelling,data,2,33,6.1,11.8
+Data Analytics,Forecasting,data,2,33,6.1,11.8
+Data Analytics,Git,practices,2,33,6.1,11.8
+Data Analytics,SDLC,practices,2,33,6.1,5.9
+Data Analytics,Salesforce,frameworks,2,33,6.1,5.9
+Data Analytics,VBA,languages,2,33,6.1,5.9
+Data Analytics,A/B testing,data,1,33,3.0,5.9
+Data Analytics,AI agents,ai,1,33,3.0,5.9
+Data Analytics,AI coding tools,ai,1,33,3.0,5.9
+Data Analytics,Automated testing,testing,1,33,3.0,5.9
+Data Analytics,Code review,practices,1,33,3.0,5.9
+Data Analytics,Customer service,soft skills,1,33,3.0,5.9
+Data Analytics,Data governance,data,1,33,3.0,5.9
+Data Analytics,Debugging,testing,1,33,3.0,5.9
+Data Analytics,Finance knowledge,practices,1,33,3.0,5.9
+Data Analytics,Front-end development,practices,1,33,3.0,5.9
+Data Analytics,Generative AI,ai,1,33,3.0,5.9
+Data Analytics,Hadoop,data,1,33,3.0,5.9
+Data Analytics,LLMs,ai,1,33,3.0,5.9
+Data Analytics,Looker,data,1,33,3.0,5.9
+Data Analytics,Microsoft Copilot,ai,1,33,3.0,5.9
+Data Analytics,Monitoring,cloud,1,33,3.0,5.9
+Data Analytics,MySQL,data,1,33,3.0,5.9
+Data Analytics,Organization,soft skills,1,33,3.0,5.9
+Data Analytics,Project management,practices,1,33,3.0,5.9
+Data Analytics,Prompt engineering,ai,1,33,3.0,5.9
+Data Analytics,Qlik,data,1,33,3.0,5.9
+Data Analytics,Relational databases,data,1,33,3.0,5.9
+Data Analytics,Risk management,practices,1,33,3.0,5.9
+Data Analytics,SAP,frameworks,1,33,3.0,5.9
+Data Analytics,SQL Server,data,1,33,3.0,5.9
+Data Analytics,SharePoint,frameworks,1,33,3.0,5.9
+Data Analytics,Snowflake,data,1,33,3.0,5.9
+Data Analytics,pandas,data,1,33,3.0,5.9
+Data Analytics,scikit-learn,ai,1,33,3.0,5.9
+Data Engineering,Python,languages,9,10,90.0,88.9
+Data Engineering,SQL,languages,9,10,90.0,88.9
+Data Engineering,ETL and pipelines,data,8,10,80.0,88.9
+Data Engineering,Automation,practices,5,10,50.0,55.6
+Data Engineering,Dashboards and reporting,data,4,10,40.0,44.4
+Data Engineering,Data quality,data,3,10,30.0,33.3
+Data Engineering,Git,practices,3,10,30.0,33.3
+Data Engineering,Machine learning,ai,3,10,30.0,33.3
+Data Engineering,Snowflake,data,3,10,30.0,33.3
+Data Engineering,Technical documentation,practices,3,10,30.0,33.3
+Data Engineering,AWS,cloud,2,10,20.0,22.2
+Data Engineering,Azure,cloud,2,10,20.0,22.2
+Data Engineering,Code review,practices,2,10,20.0,22.2
+Data Engineering,Data modelling,data,2,10,20.0,22.2
+Data Engineering,Data visualization,data,2,10,20.0,22.2
+Data Engineering,Databricks,data,2,10,20.0,22.2
+Data Engineering,Java,languages,2,10,20.0,22.2
+Data Engineering,Linux,cloud,2,10,20.0,22.2
+Data Engineering,Monitoring,cloud,2,10,20.0,22.2
+Data Engineering,Power BI,data,2,10,20.0,22.2
+Data Engineering,Troubleshooting,practices,2,10,20.0,22.2
+Data Engineering,dbt,data,2,10,20.0,22.2
+Data Engineering,.NET,frameworks,1,10,10.0,11.1
+Data Engineering,APIs,practices,1,10,10.0,11.1
+Data Engineering,Analytical thinking,soft skills,1,10,10.0,11.1
+Data Engineering,Bash,languages,1,10,10.0,11.1
+Data Engineering,CI/CD,cloud,1,10,10.0,11.1
+Data Engineering,Cloud (general),cloud,1,10,10.0,11.1
+Data Engineering,Communication,soft skills,1,10,10.0,11.1
+Data Engineering,Confluence,practices,1,10,10.0,11.1
+Data Engineering,Data analysis,data,1,10,10.0,11.1
+Data Engineering,Data governance,data,1,10,10.0,11.1
+Data Engineering,Data warehousing,data,1,10,10.0,11.1
+Data Engineering,DevOps,cloud,1,10,10.0,11.1
+Data Engineering,Excel,data,1,10,10.0,11.1
+Data Engineering,French,soft skills,1,10,10.0,11.1
+Data Engineering,Google Cloud,cloud,1,10,10.0,11.1
+Data Engineering,JavaScript,languages,1,10,10.0,11.1
+Data Engineering,Kafka,data,1,10,10.0,11.1
+Data Engineering,Kubernetes,cloud,1,10,10.0,11.1
+Data Engineering,Power Automate,frameworks,1,10,10.0,11.1
+Data Engineering,Relational databases,data,1,10,10.0,11.1
+Data Engineering,Scala,languages,1,10,10.0,11.1
+Data Engineering,Tableau,data,1,10,10.0,11.1
+Data Engineering,Terraform,cloud,1,10,10.0,11.1
+Data Engineering,UiPath and RPA,frameworks,1,10,10.0,11.1
+Data Engineering,VBA,languages,1,10,10.0,11.1
+Data Science,Python,languages,11,13,84.6,88.9
+Data Science,Statistics,data,7,13,53.8,55.6
+Data Science,Communication,soft skills,6,13,46.2,55.6
+Data Science,Machine learning,ai,6,13,46.2,55.6
+Data Science,SQL,languages,6,13,46.2,55.6
+Data Science,Automation,practices,5,13,38.5,33.3
+Data Science,R,languages,5,13,38.5,44.4
+Data Science,Data analysis,data,3,13,23.1,33.3
+Data Science,Risk management,practices,3,13,23.1,22.2
+Data Science,Technical documentation,practices,3,13,23.1,22.2
+Data Science,Analytical thinking,soft skills,2,13,15.4,22.2
+Data Science,Data quality,data,2,13,15.4,22.2
+Data Science,Data visualization,data,2,13,15.4,22.2
+Data Science,ETL and pipelines,data,2,13,15.4,22.2
+Data Science,Generative AI,ai,2,13,15.4,22.2
+Data Science,NLP,ai,2,13,15.4,22.2
+Data Science,NumPy,data,2,13,15.4,22.2
+Data Science,SAS,languages,2,13,15.4,22.2
+Data Science,Teamwork,soft skills,2,13,15.4,22.2
+Data Science,A/B testing,data,1,13,7.7,11.1
+Data Science,AI agents,ai,1,13,7.7,11.1
+Data Science,Agile,practices,1,13,7.7,11.1
+Data Science,Bash,languages,1,13,7.7,11.1
+Data Science,Cloud (general),cloud,1,13,7.7,11.1
+Data Science,Dashboards and reporting,data,1,13,7.7,11.1
+Data Science,Data cleaning,data,1,13,7.7,11.1
+Data Science,Data warehousing,data,1,13,7.7,11.1
+Data Science,Deep learning,ai,1,13,7.7,11.1
+Data Science,Flask,frameworks,1,13,7.7,11.1
+Data Science,Git,practices,1,13,7.7,11.1
+Data Science,Hadoop,data,1,13,7.7,11.1
+Data Science,Initiative,soft skills,1,13,7.7,11.1
+Data Science,LLMs,ai,1,13,7.7,11.1
+Data Science,LangChain,ai,1,13,7.7,11.1
+Data Science,Linux,cloud,1,13,7.7,11.1
+Data Science,MATLAB,languages,1,13,7.7,11.1
+Data Science,Microsoft 365,practices,1,13,7.7,11.1
+Data Science,Organization,soft skills,1,13,7.7,11.1
+Data Science,Power BI,data,1,13,7.7,11.1
+Data Science,PyTorch,ai,1,13,7.7,11.1
+Data Science,RAG,ai,1,13,7.7,11.1
+Data Science,Spark,data,1,13,7.7,11.1
+Data Science,Tableau,data,1,13,7.7,11.1
+Data Science,TensorFlow,ai,1,13,7.7,11.1
+Data Science,VBA,languages,1,13,7.7,11.1
+Data Science,pandas,data,1,13,7.7,11.1
+Data Science,scikit-learn,ai,1,13,7.7,11.1
+DevOps and Cloud,Git,practices,3,4,75.0,75.0
+DevOps and Cloud,Linux,cloud,3,4,75.0,75.0
+DevOps and Cloud,Python,languages,3,4,75.0,75.0
+DevOps and Cloud,AWS,cloud,2,4,50.0,50.0
+DevOps and Cloud,Automation,practices,2,4,50.0,50.0
+DevOps and Cloud,DevOps,cloud,2,4,50.0,50.0
+DevOps and Cloud,Docker,cloud,2,4,50.0,50.0
+DevOps and Cloud,Kubernetes,cloud,2,4,50.0,50.0
+DevOps and Cloud,Automated testing,testing,1,4,25.0,25.0
+DevOps and Cloud,Bash,languages,1,4,25.0,25.0
+DevOps and Cloud,CI/CD,cloud,1,4,25.0,25.0
+DevOps and Cloud,Cloud (general),cloud,1,4,25.0,25.0
+DevOps and Cloud,Communication,soft skills,1,4,25.0,25.0
+DevOps and Cloud,Containers,cloud,1,4,25.0,25.0
+DevOps and Cloud,Curiosity and learning,soft skills,1,4,25.0,25.0
+DevOps and Cloud,Infrastructure as code,cloud,1,4,25.0,25.0
+DevOps and Cloud,Java,languages,1,4,25.0,25.0
+DevOps and Cloud,Machine learning,ai,1,4,25.0,25.0
+DevOps and Cloud,Monitoring,cloud,1,4,25.0,25.0
+DevOps and Cloud,Oracle,data,1,4,25.0,25.0
+DevOps and Cloud,PostgreSQL,data,1,4,25.0,25.0
+DevOps and Cloud,SQL,languages,1,4,25.0,25.0
+DevOps and Cloud,Technical documentation,practices,1,4,25.0,25.0
+DevOps and Cloud,Terraform,cloud,1,4,25.0,25.0
+DevOps and Cloud,Troubleshooting,practices,1,4,25.0,25.0
+Field and Sales Engineering,Java,languages,2,2,100.0,100.0
+Field and Sales Engineering,Scala,languages,2,2,100.0,100.0
+Field and Sales Engineering,Automation,practices,1,2,50.0,100.0
+Field and Sales Engineering,Communication,soft skills,1,2,50.0,100.0
+Field and Sales Engineering,Data structures and algorithms,practices,1,2,50.0,100.0
+Field and Sales Engineering,ETL and pipelines,data,1,2,50.0,100.0
+Field and Sales Engineering,Kubernetes,cloud,1,2,50.0,100.0
+Field and Sales Engineering,PowerPoint,practices,1,2,50.0,100.0
+Field and Sales Engineering,Python,languages,1,2,50.0,100.0
+IT Support,Technical support,practices,10,16,62.5,69.2
+IT Support,Microsoft 365,practices,8,16,50.0,61.5
+IT Support,Windows,cloud,8,16,50.0,61.5
+IT Support,Troubleshooting,practices,7,16,43.8,46.2
+IT Support,SharePoint,frameworks,5,16,31.3,38.5
+IT Support,Automation,practices,4,16,25.0,23.1
+IT Support,Communication,soft skills,4,16,25.0,30.8
+IT Support,PowerShell,languages,4,16,25.0,30.8
+IT Support,Azure,cloud,3,16,18.8,15.4
+IT Support,Customer service,soft skills,3,16,18.8,23.1
+IT Support,Identity and access,practices,3,16,18.8,23.1
+IT Support,Networking,cloud,3,16,18.8,15.4
+IT Support,Teamwork,soft skills,3,16,18.8,15.4
+IT Support,Bash,languages,2,16,12.5,15.4
+IT Support,Excel,data,2,16,12.5,15.4
+IT Support,Linux,cloud,2,16,12.5,15.4
+IT Support,Power Apps,frameworks,2,16,12.5,15.4
+IT Support,Technical documentation,practices,2,16,12.5,15.4
+IT Support,Cloud (general),cloud,1,16,6.3,7.7
+IT Support,Cybersecurity,practices,1,16,6.3,7.7
+IT Support,Data quality,data,1,16,6.3,7.7
+IT Support,GIS,data,1,16,6.3,7.7
+IT Support,ITIL,practices,1,16,6.3,7.7
+IT Support,JavaScript,languages,1,16,6.3,7.7
+IT Support,Jira,practices,1,16,6.3,7.7
+IT Support,Oracle,data,1,16,6.3,7.7
+IT Support,Organization,soft skills,1,16,6.3,7.7
+IT Support,Power BI,data,1,16,6.3,7.7
+IT Support,PowerPoint,practices,1,16,6.3,7.7
+IT Support,Project management,practices,1,16,6.3,7.7
+IT Support,Python,languages,1,16,6.3,7.7
+IT Support,R,languages,1,16,6.3,7.7
+IT Support,Requirements gathering,practices,1,16,6.3,7.7
+IT Support,SAP,frameworks,1,16,6.3,7.7
+IT Support,ServiceNow,frameworks,1,16,6.3,7.7
+IT Support,VBA,languages,1,16,6.3,7.7
+IT Support,Virtualization,cloud,1,16,6.3,7.7
+IT Support,iOS development,frameworks,1,16,6.3,7.7
+Machine Learning and AI,Python,languages,26,45,57.8,66.7
+Machine Learning and AI,Machine learning,ai,22,45,48.9,72.2
+Machine Learning and AI,LLMs,ai,15,45,33.3,44.4
+Machine Learning and AI,PyTorch,ai,15,45,33.3,38.9
+Machine Learning and AI,AI agents,ai,14,45,31.1,44.4
+Machine Learning and AI,Research,practices,13,45,28.9,33.3
+Machine Learning and AI,Robotics,ai,11,45,24.4,33.3
+Machine Learning and AI,Deep learning,ai,8,45,17.8,27.8
+Machine Learning and AI,Reinforcement learning,ai,8,45,17.8,16.7
+Machine Learning and AI,Computer vision,ai,7,45,15.6,27.8
+Machine Learning and AI,C++,languages,5,45,11.1,22.2
+Machine Learning and AI,Git,practices,5,45,11.1,22.2
+Machine Learning and AI,Model evaluation,ai,5,45,11.1,27.8
+Machine Learning and AI,Communication,soft skills,4,45,8.9,22.2
+Machine Learning and AI,Fine-tuning,ai,4,45,8.9,16.7
+Machine Learning and AI,TensorFlow,ai,4,45,8.9,22.2
+Machine Learning and AI,Transformers,ai,4,45,8.9,16.7
+Machine Learning and AI,scikit-learn,ai,4,45,8.9,22.2
+Machine Learning and AI,APIs,practices,3,45,6.7,16.7
+Machine Learning and AI,Debugging,testing,3,45,6.7,11.1
+Machine Learning and AI,Generative AI,ai,3,45,6.7,16.7
+Machine Learning and AI,LangChain,ai,3,45,6.7,16.7
+Machine Learning and AI,Simulation,practices,3,45,6.7,16.7
+Machine Learning and AI,Azure,cloud,2,45,4.4,11.1
+Machine Learning and AI,C#,languages,2,45,4.4,11.1
+Machine Learning and AI,ETL and pipelines,data,2,45,4.4,11.1
+Machine Learning and AI,Hugging Face,ai,2,45,4.4,11.1
+Machine Learning and AI,Java,languages,2,45,4.4,11.1
+Machine Learning and AI,RAG,ai,2,45,4.4,11.1
+Machine Learning and AI,React,frameworks,2,45,4.4,11.1
+Machine Learning and AI,Spark,data,2,45,4.4,11.1
+Machine Learning and AI,Speech AI,ai,2,45,4.4,11.1
+Machine Learning and AI,Statistics,data,2,45,4.4,11.1
+Machine Learning and AI,.NET,frameworks,1,45,2.2,5.6
+Machine Learning and AI,AI coding tools,ai,1,45,2.2,5.6
+Machine Learning and AI,AWS,cloud,1,45,2.2,5.6
+Machine Learning and AI,Analytical thinking,soft skills,1,45,2.2,5.6
+Machine Learning and AI,Angular,frameworks,1,45,2.2,5.6
+Machine Learning and AI,Back-end development,practices,1,45,2.2,5.6
+Machine Learning and AI,C,languages,1,45,2.2,5.6
+Machine Learning and AI,CUDA and GPU,ai,1,45,2.2,5.6
+Machine Learning and AI,Code review,practices,1,45,2.2,5.6
+Machine Learning and AI,Curiosity and learning,soft skills,1,45,2.2,5.6
+Machine Learning and AI,Dashboards and reporting,data,1,45,2.2,5.6
+Machine Learning and AI,Data analysis,data,1,45,2.2,5.6
+Machine Learning and AI,Data quality,data,1,45,2.2,5.6
+Machine Learning and AI,Data visualization,data,1,45,2.2,5.6
+Machine Learning and AI,Distributed systems,cloud,1,45,2.2,5.6
+Machine Learning and AI,Docker,cloud,1,45,2.2,5.6
+Machine Learning and AI,Forecasting,data,1,45,2.2,5.6
+Machine Learning and AI,Front-end development,practices,1,45,2.2,5.6
+Machine Learning and AI,Go,languages,1,45,2.2,5.6
+Machine Learning and AI,Google Cloud,cloud,1,45,2.2,5.6
+Machine Learning and AI,Hadoop,data,1,45,2.2,5.6
+Machine Learning and AI,Initiative,soft skills,1,45,2.2,5.6
+Machine Learning and AI,JavaScript,languages,1,45,2.2,5.6
+Machine Learning and AI,Kubernetes,cloud,1,45,2.2,5.6
+Machine Learning and AI,Linux,cloud,1,45,2.2,5.6
+Machine Learning and AI,Matplotlib,data,1,45,2.2,5.6
+Machine Learning and AI,Microservices,practices,1,45,2.2,5.6
+Machine Learning and AI,Mobile development,practices,1,45,2.2,5.6
+Machine Learning and AI,Model Context Protocol,ai,1,45,2.2,5.6
+Machine Learning and AI,NLP,ai,1,45,2.2,5.6
+Machine Learning and AI,Plotly,data,1,45,2.2,5.6
+Machine Learning and AI,Problem solving,soft skills,1,45,2.2,5.6
+Machine Learning and AI,Prompt engineering,ai,1,45,2.2,5.6
+Machine Learning and AI,REST APIs,practices,1,45,2.2,5.6
+Machine Learning and AI,SQL,languages,1,45,2.2,5.6
+Machine Learning and AI,Seaborn,data,1,45,2.2,5.6
+Machine Learning and AI,Stakeholder management,soft skills,1,45,2.2,5.6
+Machine Learning and AI,Teamwork,soft skills,1,45,2.2,5.6
+Machine Learning and AI,Technical documentation,practices,1,45,2.2,5.6
+Machine Learning and AI,TypeScript,languages,1,45,2.2,5.6
+Machine Learning and AI,Vue,frameworks,1,45,2.2,5.6
+Machine Learning and AI,Web development,practices,1,45,2.2,5.6
+Machine Learning and AI,pandas,data,1,45,2.2,5.6
+Other,Teamwork,soft skills,3,3,100.0,100.0
+Other,Automation,practices,2,3,66.7,100.0
+Other,Communication,soft skills,2,3,66.7,100.0
+Other,Initiative,soft skills,2,3,66.7,100.0
+Other,Model Context Protocol,ai,2,3,66.7,100.0
+Other,Python,languages,2,3,66.7,50.0
+Other,Requirements gathering,practices,2,3,66.7,50.0
+Other,Stakeholder management,soft skills,2,3,66.7,50.0
+Other,AI agents,ai,1,3,33.3,50.0
+Other,APIs,practices,1,3,33.3,50.0
+Other,AWS,cloud,1,3,33.3,50.0
+Other,Adaptability,soft skills,1,3,33.3,50.0
+Other,Analytical thinking,soft skills,1,3,33.3,50.0
+Other,Azure,cloud,1,3,33.3,50.0
+Other,C,languages,1,3,33.3,50.0
+Other,C#,languages,1,3,33.3,50.0
+Other,C++,languages,1,3,33.3,50.0
+Other,CI/CD,cloud,1,3,33.3,50.0
+Other,CSS,languages,1,3,33.3,50.0
+Other,Cloud (general),cloud,1,3,33.3,50.0
+Other,Code review,practices,1,3,33.3,50.0
+Other,Curiosity and learning,soft skills,1,3,33.3,50.0
+Other,Dashboards and reporting,data,1,3,33.3,50.0
+Other,Data modelling,data,1,3,33.3,50.0
+Other,Databricks,data,1,3,33.3,50.0
+Other,ETL and pipelines,data,1,3,33.3,50.0
+Other,Finance knowledge,practices,1,3,33.3,50.0
+Other,Git,practices,1,3,33.3,50.0
+Other,Google Cloud,cloud,1,3,33.3,50.0
+Other,HTML,languages,1,3,33.3,50.0
+Other,Integration testing,testing,1,3,33.3,50.0
+Other,Java,languages,1,3,33.3,50.0
+Other,JavaScript,languages,1,3,33.3,50.0
+Other,LLMs,ai,1,3,33.3,50.0
+Other,Linux,cloud,1,3,33.3,50.0
+Other,MLOps,ai,1,3,33.3,50.0
+Other,Microsoft 365,practices,1,3,33.3,50.0
+Other,Model evaluation,ai,1,3,33.3,50.0
+Other,MySQL,data,1,3,33.3,50.0
+Other,NLP,ai,1,3,33.3,50.0
+Other,Problem solving,soft skills,1,3,33.3,50.0
+Other,Prompt engineering,ai,1,3,33.3,50.0
+Other,QA testing,testing,1,3,33.3,50.0
+Other,Relational databases,data,1,3,33.3,50.0
+Other,SDLC,practices,1,3,33.3,50.0
+Other,SQL,languages,1,3,33.3,50.0
+Other,SQL Server,data,1,3,33.3,50.0
+Other,Simulation,practices,1,3,33.3,50.0
+Other,Snowflake,data,1,3,33.3,50.0
+Other,Technical documentation,practices,1,3,33.3,50.0
+Other,Teradata,data,1,3,33.3,50.0
+Other,Windows,cloud,1,3,33.3,50.0
+Other,pandas,data,1,3,33.3,50.0
+QA Testing,QA testing,testing,4,4,100.0,100.0
+QA Testing,Automation,practices,3,4,75.0,75.0
+QA Testing,Test plans,testing,3,4,75.0,75.0
+QA Testing,Automated testing,testing,2,4,50.0,50.0
+QA Testing,Communication,soft skills,2,4,50.0,50.0
+QA Testing,AI agents,ai,1,4,25.0,25.0
+QA Testing,Analytical thinking,soft skills,1,4,25.0,25.0
+QA Testing,Attention to detail,soft skills,1,4,25.0,25.0
+QA Testing,Curiosity and learning,soft skills,1,4,25.0,25.0
+QA Testing,Embedded systems,practices,1,4,25.0,25.0
+QA Testing,Integration testing,testing,1,4,25.0,25.0
+QA Testing,Machine learning,ai,1,4,25.0,25.0
+QA Testing,NLP,ai,1,4,25.0,25.0
+QA Testing,Process improvement,practices,1,4,25.0,25.0
+QA Testing,Python,languages,1,4,25.0,25.0
+QA Testing,SQL,languages,1,4,25.0,25.0
+QA Testing,Selenium,testing,1,4,25.0,25.0
+QA Testing,Tableau,data,1,4,25.0,25.0
+QA Testing,UiPath and RPA,frameworks,1,4,25.0,25.0
+QA Testing,VBA,languages,1,4,25.0,25.0
+QA Testing,pytest,testing,1,4,25.0,25.0
+Security,Cybersecurity,practices,6,9,66.7,75.0
+Security,Communication,soft skills,3,9,33.3,37.5
+Security,Analytical thinking,soft skills,2,9,22.2,25.0
+Security,Customer service,soft skills,2,9,22.2,25.0
+Security,Risk management,practices,2,9,22.2,25.0
+Security,AI agents,ai,1,9,11.1,12.5
+Security,Agile,practices,1,9,11.1,12.5
+Security,Automation,practices,1,9,11.1,12.5
+Security,Business intelligence,data,1,9,11.1,12.5
+Security,Compliance,practices,1,9,11.1,12.5
+Security,Containers,cloud,1,9,11.1,12.5
+Security,Curiosity and learning,soft skills,1,9,11.1,12.5
+Security,Dashboards and reporting,data,1,9,11.1,12.5
+Security,Data analysis,data,1,9,11.1,12.5
+Security,Docker,cloud,1,9,11.1,12.5
+Security,Excel,data,1,9,11.1,12.5
+Security,French,soft skills,1,9,11.1,12.5
+Security,Initiative,soft skills,1,9,11.1,12.5
+Security,Kubernetes,cloud,1,9,11.1,12.5
+Security,LLMs,ai,1,9,11.1,12.5
+Security,Linux,cloud,1,9,11.1,12.5
+Security,Microsoft 365,practices,1,9,11.1,12.5
+Security,Organization,soft skills,1,9,11.1,12.5
+Security,Power BI,data,1,9,11.1,12.5
+Security,PowerPoint,practices,1,9,11.1,12.5
+Security,Problem solving,soft skills,1,9,11.1,12.5
+Security,Rust,languages,1,9,11.1,12.5
+Security,Security monitoring,practices,1,9,11.1,12.5
+Security,Teamwork,soft skills,1,9,11.1,12.5
+Security,Technical documentation,practices,1,9,11.1,12.5
+Security,Virtualization,cloud,1,9,11.1,12.5
+Software,Python,languages,45,89,50.6,61.3
+Software,Communication,soft skills,36,89,40.4,50.0
+Software,Java,languages,31,89,34.8,38.7
+Software,Teamwork,soft skills,30,89,33.7,41.9
+Software,APIs,practices,28,89,31.5,32.3
+Software,Git,practices,27,89,30.3,33.9
+Software,Back-end development,practices,26,89,29.2,37.1
+Software,JavaScript,languages,23,89,25.8,32.3
+Software,Problem solving,soft skills,22,89,24.7,32.3
+Software,AWS,cloud,21,89,23.6,24.2
+Software,Curiosity and learning,soft skills,21,89,23.6,32.3
+Software,C++,languages,20,89,22.5,30.6
+Software,Code review,practices,20,89,22.5,29.0
+Software,CI/CD,cloud,19,89,21.3,22.6
+Software,Cloud (general),cloud,18,89,20.2,25.8
+Software,Troubleshooting,practices,17,89,19.1,22.6
+Software,TypeScript,languages,17,89,19.1,25.8
+Software,Debugging,testing,16,89,18.0,21.0
+Software,Front-end development,practices,16,89,18.0,21.0
+Software,Adaptability,soft skills,15,89,16.9,19.4
+Software,Data structures and algorithms,practices,15,89,16.9,19.4
+Software,Full-stack development,practices,15,89,16.9,17.7
+Software,React,frameworks,15,89,16.9,21.0
+Software,SQL,languages,15,89,16.9,22.6
+Software,Agile,practices,14,89,15.7,19.4
+Software,Analytical thinking,soft skills,14,89,15.7,19.4
+Software,Automation,practices,14,89,15.7,19.4
+Software,Go,languages,13,89,14.6,14.5
+Software,Initiative,soft skills,13,89,14.6,17.7
+Software,C#,languages,12,89,13.5,17.7
+Software,SDLC,practices,12,89,13.5,9.7
+Software,Technical documentation,practices,12,89,13.5,17.7
+Software,Web development,practices,12,89,13.5,16.1
+Software,AI agents,ai,11,89,12.4,16.1
+Software,Microservices,practices,11,89,12.4,8.1
+Software,System design,practices,11,89,12.4,12.9
+Software,LLMs,ai,10,89,11.2,14.5
+Software,Linux,cloud,10,89,11.2,16.1
+Software,Object-oriented programming,practices,10,89,11.2,14.5
+Software,Requirements gathering,practices,10,89,11.2,8.1
+Software,ETL and pipelines,data,9,89,10.1,14.5
+Software,Generative AI,ai,9,89,10.1,14.5
+Software,.NET,frameworks,8,89,9.0,12.9
+Software,AI coding tools,ai,8,89,9.0,12.9
+Software,Azure,cloud,8,89,9.0,12.9
+Software,Leadership,soft skills,8,89,9.0,8.1
+Software,Automated testing,testing,7,89,7.9,11.3
+Software,Identity and access,practices,7,89,7.9,6.5
+Software,Machine learning,ai,7,89,7.9,8.1
+Software,Mobile development,practices,7,89,7.9,9.7
+Software,Node.js,frameworks,7,89,7.9,6.5
+Software,QA testing,testing,7,89,7.9,9.7
+Software,REST APIs,practices,7,89,7.9,11.3
+Software,DevOps,cloud,6,89,6.7,9.7
+Software,Distributed systems,cloud,6,89,6.7,9.7
+Software,Docker,cloud,6,89,6.7,9.7
+Software,Excel,data,6,89,6.7,6.5
+Software,Jenkins,cloud,6,89,6.7,1.6
+Software,Kotlin,languages,6,89,6.7,9.7
+Software,Monitoring,cloud,6,89,6.7,4.8
+Software,PostgreSQL,data,6,89,6.7,8.1
+Software,Stakeholder management,soft skills,6,89,6.7,9.7
+Software,UI/UX design,practices,6,89,6.7,9.7
+Software,Unit testing,testing,6,89,6.7,8.1
+Software,Android development,frameworks,5,89,5.6,8.1
+Software,Attention to detail,soft skills,5,89,5.6,8.1
+Software,Containers,cloud,5,89,5.6,8.1
+Software,Embedded systems,practices,5,89,5.6,8.1
+Software,HTML,languages,5,89,5.6,8.1
+Software,Process improvement,practices,5,89,5.6,8.1
+Software,Rust,languages,5,89,5.6,8.1
+Software,Angular,frameworks,4,89,4.5,6.5
+Software,C,languages,4,89,4.5,6.5
+Software,CSS,languages,4,89,4.5,6.5
+Software,Cybersecurity,practices,4,89,4.5,6.5
+Software,Finance knowledge,practices,4,89,4.5,6.5
+Software,Integration testing,testing,4,89,4.5,6.5
+Software,Kubernetes,cloud,4,89,4.5,6.5
+Software,Microsoft 365,practices,4,89,4.5,4.8
+Software,PowerPoint,practices,4,89,4.5,3.2
+Software,RAG,ai,4,89,4.5,6.5
+Software,Vue,frameworks,4,89,4.5,6.5
+Software,iOS development,frameworks,4,89,4.5,6.5
+Software,CUDA and GPU,ai,3,89,3.4,3.2
+Software,Compliance,practices,3,89,3.4,4.8
+Software,Dashboards and reporting,data,3,89,3.4,4.8
+Software,Data analysis,data,3,89,3.4,4.8
+Software,Data modelling,data,3,89,3.4,4.8
+Software,French,soft skills,3,89,3.4,4.8
+Software,Google Cloud,cloud,3,89,3.4,4.8
+Software,Infrastructure as code,cloud,3,89,3.4,4.8
+Software,Model evaluation,ai,3,89,3.4,4.8
+Software,Next.js,frameworks,3,89,3.4,4.8
+Software,Project management,practices,3,89,3.4,3.2
+Software,Prompt engineering,ai,3,89,3.4,4.8
+Software,Redis,data,3,89,3.4,4.8
+Software,Robotics,ai,3,89,3.4,4.8
+Software,Ruby,languages,3,89,3.4,4.8
+Software,Spark,data,3,89,3.4,4.8
+Software,Swift,languages,3,89,3.4,4.8
+Software,Test plans,testing,3,89,3.4,3.2
+Software,Bash,languages,2,89,2.2,3.2
+Software,Computer vision,ai,2,89,2.2,3.2
+Software,Data visualization,data,2,89,2.2,3.2
+Software,Hadoop,data,2,89,2.2,3.2
+Software,ITIL,practices,2,89,2.2,3.2
+Software,Kafka,data,2,89,2.2,3.2
+Software,Model Context Protocol,ai,2,89,2.2,3.2
+Software,MySQL,data,2,89,2.2,3.2
+Software,Networking,cloud,2,89,2.2,3.2
+Software,NoSQL,data,2,89,2.2,3.2
+Software,Organization,soft skills,2,89,2.2,3.2
+Software,Power BI,data,2,89,2.2,1.6
+Software,Qt,frameworks,2,89,2.2,3.2
+Software,R,languages,2,89,2.2,3.2
+Software,Relational databases,data,2,89,2.2,3.2
+Software,Research,practices,2,89,2.2,3.2
+Software,SAP,frameworks,2,89,2.2,3.2
+Software,SQL Server,data,2,89,2.2,3.2
+Software,Scala,languages,2,89,2.2,3.2
+Software,Serverless,cloud,2,89,2.2,1.6
+Software,ServiceNow,frameworks,2,89,2.2,3.2
+Software,Spring,frameworks,2,89,2.2,3.2
+Software,Tailwind CSS,frameworks,2,89,2.2,3.2
+Software,Unity,frameworks,2,89,2.2,3.2
+Software,Windows,cloud,2,89,2.2,3.2
+Software,ABAP,languages,1,89,1.1,1.6
+Software,Customer service,soft skills,1,89,1.1,1.6
+Software,Data warehousing,data,1,89,1.1,1.6
+Software,Databricks,data,1,89,1.1,1.6
+Software,Deep learning,ai,1,89,1.1,1.6
+Software,Django,frameworks,1,89,1.1,1.6
+Software,GraphQL,languages,1,89,1.1,1.6
+Software,JUnit,testing,1,89,1.1,1.6
+Software,Jest,testing,1,89,1.1,1.6
+Software,Jira,practices,1,89,1.1,1.6
+Software,LangChain,ai,1,89,1.1,1.6
+Software,MATLAB,languages,1,89,1.1,1.6
+Software,NLP,ai,1,89,1.1,1.6
+Software,NumPy,data,1,89,1.1,1.6
+Software,PHP,languages,1,89,1.1,1.6
+Software,Performance testing,testing,1,89,1.1,1.6
+Software,Power Platform,frameworks,1,89,1.1,1.6
+Software,ROS,frameworks,1,89,1.1,1.6
+Software,React Native,frameworks,1,89,1.1,1.6
+Software,Risk management,practices,1,89,1.1,1.6
+Software,Salesforce,frameworks,1,89,1.1,1.6
+Software,Selenium,testing,1,89,1.1,1.6
+Software,Statistics,data,1,89,1.1,1.6
+Software,UiPath and RPA,frameworks,1,89,1.1,1.6
+Software,Unreal Engine,frameworks,1,89,1.1,1.6
+Software,VBA,languages,1,89,1.1,1.6
+Software,WebGL and 3D graphics,frameworks,1,89,1.1,1.6
+Software,pandas,data,1,89,1.1,1.6

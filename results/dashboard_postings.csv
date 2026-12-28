@@ -1,0 +1,84 @@
+role_group,company_type,city,postings
+Business and Product,Banks,Toronto,8
+Business and Product,Everyone else,Calgary,3
+Business and Product,Everyone else,Montreal,1
+Business and Product,Everyone else,Multiple cities,1
+Business and Product,Everyone else,Other cities,1
+Business and Product,Tech companies,Not stated,1
+Business and Product,Tech companies,Toronto,2
+Data Analytics,Banks,Bedford,1
+Data Analytics,Banks,Other cities,1
+Data Analytics,Banks,Toronto,15
+Data Analytics,Banks,Vancouver,1
+Data Analytics,Everyone else,Calgary,3
+Data Analytics,Everyone else,Montreal,1
+Data Analytics,Everyone else,Multiple cities,1
+Data Analytics,Everyone else,Not stated,1
+Data Analytics,Everyone else,Other cities,4
+Data Analytics,Everyone else,Toronto,3
+Data Analytics,Tech companies,Toronto,1
+Data Analytics,Tech companies,Vancouver,1
+Data Engineering,Banks,Toronto,3
+Data Engineering,Everyone else,Calgary,2
+Data Engineering,Everyone else,Montreal,1
+Data Engineering,Everyone else,Other cities,1
+Data Engineering,Tech companies,Not stated,2
+Data Engineering,Tech companies,Toronto,1
+Data Science,Banks,Other cities,1
+Data Science,Banks,Toronto,7
+Data Science,Everyone else,Montreal,1
+Data Science,Everyone else,Vancouver,1
+Data Science,Tech companies,Toronto,3
+DevOps and Cloud,Banks,Other cities,1
+DevOps and Cloud,Tech companies,Montreal,1
+DevOps and Cloud,Tech companies,Other cities,1
+DevOps and Cloud,Tech companies,Waterloo,1
+Field and Sales Engineering,Tech companies,Other cities,2
+IT Support,Everyone else,Calgary,4
+IT Support,Everyone else,Markham,1
+IT Support,Everyone else,Not stated,2
+IT Support,Everyone else,Other cities,5
+IT Support,Everyone else,Toronto,3
+IT Support,Tech companies,Toronto,1
+Machine Learning and AI,Banks,Montreal,1
+Machine Learning and AI,Banks,Multiple cities,1
+Machine Learning and AI,Banks,Toronto,1
+Machine Learning and AI,Everyone else,Montreal,1
+Machine Learning and AI,Everyone else,Not stated,2
+Machine Learning and AI,Everyone else,Waterloo,2
+Machine Learning and AI,Tech companies,Markham,15
+Machine Learning and AI,Tech companies,Montreal,7
+Machine Learning and AI,Tech companies,Multiple cities,1
+Machine Learning and AI,Tech companies,Other cities,2
+Machine Learning and AI,Tech companies,Toronto,6
+Machine Learning and AI,Tech companies,Vancouver,4
+Machine Learning and AI,Tech companies,Waterloo,2
+Other,Banks,Toronto,2
+Other,Everyone else,Toronto,1
+QA Testing,Banks,Multiple cities,1
+QA Testing,Tech companies,Toronto,3
+Security,Banks,Toronto,1
+Security,Everyone else,Montreal,2
+Security,Everyone else,Multiple cities,2
+Security,Everyone else,Toronto,2
+Security,Tech companies,Multiple cities,1
+Security,Tech companies,Not stated,1
+Software,Banks,Multiple cities,1
+Software,Banks,Not stated,1
+Software,Banks,Toronto,13
+Software,Everyone else,Calgary,1
+Software,Everyone else,Montreal,2
+Software,Everyone else,Multiple cities,3
+Software,Everyone else,Not stated,1
+Software,Everyone else,Other cities,9
+Software,Everyone else,Toronto,4
+Software,Everyone else,Vancouver,4
+Software,Everyone else,Waterloo,1
+Software,Tech companies,Bedford,4
+Software,Tech companies,Calgary,1
+Software,Tech companies,Montreal,7
+Software,Tech companies,Multiple cities,4
+Software,Tech companies,Not stated,9
+Software,Tech companies,Other cities,3
+Software,Tech companies,Toronto,15
+Software,Tech companies,Vancouver,6

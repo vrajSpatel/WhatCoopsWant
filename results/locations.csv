@@ -1,0 +1,35 @@
+city,province,postings,hybrid,on_site,remote,not_stated
+Toronto,ON,95,18,6,2,69
+Montreal,QC,25,5,4,0,16
+Not stated,Not stated,20,4,3,4,9
+Vancouver,BC,17,7,1,0,9
+Markham,ON,16,1,0,0,15
+Calgary,AB,14,0,2,0,12
+Multiple cities,Multiple,12,6,1,0,5
+Waterloo,ON,6,0,0,0,6
+Bedford,NS,5,0,4,0,1
+Kitchener,ON,4,0,1,0,3
+Edmonton,AB,3,0,0,0,3
+Multiple cities,QC,3,3,0,0,0
+Drummondville,QC,2,0,0,0,2
+North York,ON,2,2,0,0,0
+Richmond Hill,ON,2,1,0,0,1
+Bromont,QC,1,0,1,0,0
+Cambridge,ON,1,0,1,0,0
+Etobicoke,ON,1,0,0,0,1
+Laval,QC,1,1,0,0,0
+London,ON,1,0,0,0,1
+Mississauga,ON,1,0,1,0,0
+Multiple cities,ON,1,0,0,0,1
+Nisku,AB,1,0,0,0,1
+Oshawa,ON,1,0,0,0,1
+Ottawa,ON,1,1,0,0,0
+Penetanguishene,ON,1,0,0,0,1
+Peterborough,ON,1,0,0,0,1
+Pointe-Claire,QC,1,0,0,0,1
+Rouyn-Noranda,QC,1,0,0,0,1
+Saint-Bruno-de-Montarville,QC,1,0,0,0,1
+Saint-Sauveur,QC,1,0,0,0,1
+Tiverton,ON,1,0,1,0,0
+Victoria,BC,1,0,0,1,0
+Winnipeg,MB,1,0,0,0,1

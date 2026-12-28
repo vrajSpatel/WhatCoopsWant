@@ -1,0 +1,186 @@
+skill,category,must_have,nice_to_have,must_pct
+Python,languages,84,13,86.6
+Communication,soft skills,53,6,89.8
+SQL,languages,36,12,75.0
+Git,practices,22,13,62.9
+Teamwork,soft skills,29,3,90.6
+Java,languages,26,4,86.7
+Analytical thinking,soft skills,27,0,100.0
+APIs,practices,10,15,40.0
+AWS,cloud,7,18,28.0
+Curiosity and learning,soft skills,23,1,95.8
+Machine learning,ai,18,6,75.0
+C++,languages,18,5,78.3
+Excel,data,19,4,82.6
+Problem solving,soft skills,22,1,95.7
+JavaScript,languages,18,3,85.7
+Linux,cloud,12,7,63.2
+Microsoft 365,practices,17,2,89.5
+LLMs,ai,13,5,72.2
+Power BI,data,13,3,81.3
+PyTorch,ai,15,1,93.8
+Cloud (general),cloud,5,10,33.3
+ETL and pipelines,data,8,7,53.3
+TypeScript,languages,12,3,80.0
+Agile,practices,8,5,61.5
+CI/CD,cloud,1,12,7.7
+Tableau,data,9,4,69.2
+C#,languages,11,1,91.7
+Go,languages,7,5,58.3
+Initiative,soft skills,11,1,91.7
+PowerPoint,practices,12,0,100.0
+R,languages,10,2,83.3
+React,frameworks,5,7,41.7
+AI agents,ai,9,2,81.8
+Azure,cloud,5,6,45.5
+Attention to detail,soft skills,9,1,90.0
+Back-end development,practices,6,4,60.0
+Data analysis,data,10,0,100.0
+.NET,frameworks,8,1,88.9
+Adaptability,soft skills,9,0,100.0
+Automation,practices,3,6,33.3
+French,soft skills,6,3,66.7
+Kubernetes,cloud,5,4,55.6
+Research,practices,6,3,66.7
+Web development,practices,6,3,66.7
+Data structures and algorithms,practices,8,0,100.0
+Docker,cloud,4,4,50.0
+Front-end development,practices,3,5,37.5
+Generative AI,ai,6,2,75.0
+Object-oriented programming,practices,8,0,100.0
+Robotics,ai,4,4,50.0
+Statistics,data,8,0,100.0
+Windows,cloud,7,1,87.5
+Automated testing,testing,3,4,42.9
+Debugging,testing,4,3,57.1
+Microservices,practices,1,6,14.3
+Stakeholder management,soft skills,6,1,85.7
+AI coding tools,ai,5,1,83.3
+Bash,languages,2,4,33.3
+C,languages,4,2,66.7
+Deep learning,ai,6,0,100.0
+Google Cloud,cloud,0,6,0.0
+REST APIs,practices,5,1,83.3
+Rust,languages,4,2,66.7
+scikit-learn,ai,6,0,100.0
+Code review,practices,3,2,60.0
+Containers,cloud,3,2,60.0
+Customer service,soft skills,4,1,80.0
+Distributed systems,cloud,2,3,40.0
+Finance knowledge,practices,3,2,60.0
+HTML,languages,4,1,80.0
+Jenkins,cloud,0,5,0.0
+LangChain,ai,2,3,40.0
+Leadership,soft skills,5,0,100.0
+NLP,ai,3,2,60.0
+Organization,soft skills,4,1,80.0
+QA testing,testing,3,2,60.0
+RAG,ai,3,2,60.0
+Relational databases,data,5,0,100.0
+Requirements gathering,practices,3,2,60.0
+SDLC,practices,4,1,80.0
+SharePoint,frameworks,3,2,60.0
+Technical documentation,practices,4,1,80.0
+TensorFlow,ai,5,0,100.0
+Troubleshooting,practices,5,0,100.0
+VBA,languages,4,1,80.0
+pandas,data,5,0,100.0
+Android development,frameworks,2,2,50.0
+CSS,languages,3,1,75.0
+Dashboards and reporting,data,2,2,50.0
+Data modelling,data,3,1,75.0
+Databricks,data,1,3,25.0
+Embedded systems,practices,3,1,75.0
+Full-stack development,practices,2,2,50.0
+Identity and access,practices,1,3,25.0
+Kotlin,languages,4,0,100.0
+Monitoring,cloud,1,3,25.0
+Networking,cloud,2,2,50.0
+Node.js,frameworks,2,2,50.0
+PostgreSQL,data,2,2,50.0
+Prompt engineering,ai,2,2,50.0
+SAS,languages,4,0,100.0
+Scala,languages,4,0,100.0
+Snowflake,data,1,3,25.0
+System design,practices,4,0,100.0
+UI/UX design,practices,2,2,50.0
+Angular,frameworks,0,3,0.0
+Business intelligence,data,3,0,100.0
+Cybersecurity,practices,2,1,66.7
+Mobile development,practices,1,2,33.3
+Model Context Protocol,ai,2,1,66.7
+MySQL,data,2,1,66.7
+NumPy,data,3,0,100.0
+PowerShell,languages,1,2,33.3
+Project management,practices,1,2,33.3
+Risk management,practices,2,1,66.7
+Ruby,languages,2,1,66.7
+Spark,data,2,1,66.7
+Technical support,practices,1,2,33.3
+Transformers,ai,3,0,100.0
+iOS development,frameworks,1,2,33.3
+CUDA and GPU,ai,1,1,50.0
+Compliance,practices,0,2,0.0
+Computer vision,ai,2,0,100.0
+Data cleaning,data,2,0,100.0
+Data visualization,data,1,1,50.0
+DevOps,cloud,1,1,50.0
+Hadoop,data,1,1,50.0
+Hugging Face,ai,1,1,50.0
+Infrastructure as code,cloud,0,2,0.0
+Jira,practices,0,2,0.0
+MATLAB,languages,2,0,100.0
+Next.js,frameworks,1,1,50.0
+NoSQL,data,1,1,50.0
+Process improvement,practices,0,2,0.0
+Qt,frameworks,0,2,0.0
+Reinforcement learning,ai,2,0,100.0
+SAP,frameworks,1,1,50.0
+Selenium,testing,2,0,100.0
+Swift,languages,2,0,100.0
+Terraform,cloud,0,2,0.0
+UiPath and RPA,frameworks,0,2,0.0
+Unit testing,testing,1,1,50.0
+Unity,frameworks,1,1,50.0
+Vue,frameworks,1,1,50.0
+dbt,data,0,2,0.0
+ABAP,languages,1,0,100.0
+Confluence,practices,0,1,0.0
+Data quality,data,0,1,0.0
+Data warehousing,data,0,1,0.0
+Django,frameworks,1,0,100.0
+Fine-tuning,ai,1,0,100.0
+Forecasting,data,1,0,100.0
+GraphQL,languages,1,0,100.0
+ITIL,practices,0,1,0.0
+Kafka,data,0,1,0.0
+Looker,data,1,0,100.0
+MLOps,ai,0,1,0.0
+Matplotlib,data,1,0,100.0
+Microsoft Copilot,ai,0,1,0.0
+Model evaluation,ai,0,1,0.0
+Oracle,data,1,0,100.0
+PHP,languages,1,0,100.0
+Plotly,data,1,0,100.0
+Power Apps,frameworks,1,0,100.0
+Power Automate,frameworks,0,1,0.0
+Power Platform,frameworks,1,0,100.0
+Qlik,data,1,0,100.0
+ROS,frameworks,0,1,0.0
+React Native,frameworks,1,0,100.0
+Redis,data,0,1,0.0
+SQL Server,data,1,0,100.0
+Salesforce,frameworks,0,1,0.0
+Seaborn,data,1,0,100.0
+Security monitoring,practices,0,1,0.0
+ServiceNow,frameworks,0,1,0.0
+Simulation,practices,0,1,0.0
+Speech AI,ai,1,0,100.0
+Spring,frameworks,1,0,100.0
+Tailwind CSS,frameworks,1,0,100.0
+Teradata,data,1,0,100.0
+Unreal Engine,frameworks,1,0,100.0
+User acceptance testing,testing,0,1,0.0
+Virtualization,cloud,1,0,100.0
+WebGL and 3D graphics,frameworks,0,1,0.0
+pytest,testing,1,0,100.0

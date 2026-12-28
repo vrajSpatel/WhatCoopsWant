@@ -1,0 +1,481 @@
+skill_a,skill_b,together,lift
+Python,SQL,45,1.74
+Java,Python,32,1.75
+Git,Python,31,1.57
+Machine learning,Python,28,1.39
+Automation,Python,28,1.3
+ETL and pipelines,Python,27,1.86
+ETL and pipelines,SQL,22,3.16
+C++,Python,22,1.8
+LLMs,Python,21,1.54
+APIs,Git,20,3.54
+Automation,SQL,20,1.94
+AWS,Python,20,1.47
+Code review,Python,19,1.62
+JavaScript,Python,19,1.45
+APIs,Python,19,1.23
+AI agents,LLMs,18,4.91
+AWS,Git,18,3.62
+Dashboards and reporting,SQL,18,2.67
+Python,Technical documentation,18,1.16
+APIs,Back-end development,17,4.67
+Code review,Git,17,3.97
+Cloud (general),Python,17,1.57
+AI agents,Python,17,1.17
+Back-end development,Python,16,1.26
+Dashboards and reporting,Python,16,1.14
+APIs,AWS,15,3.84
+Java,JavaScript,15,3.37
+Power BI,SQL,15,3.18
+Linux,Python,15,1.52
+Back-end development,Front-end development,14,7.06
+APIs,CI/CD,14,4.72
+CI/CD,Git,14,3.71
+Python,R,14,2.13
+PyTorch,Python,14,1.86
+Power BI,Python,14,1.42
+Excel,PowerPoint,13,8.75
+SQL,Tableau,13,4.14
+AWS,Back-end development,13,4.07
+Back-end development,Git,13,2.81
+Automation,ETL and pipelines,13,2.23
+Automation,Technical documentation,13,2.1
+Python,TypeScript,13,1.54
+CI/CD,Python,13,1.26
+Excel,Power BI,12,5.38
+Back-end development,CI/CD,12,4.95
+AWS,CI/CD,12,4.61
+Git,Linux,12,3.33
+APIs,LLMs,12,3.07
+C++,Java,12,2.9
+AWS,Java,12,2.6
+AI agents,Machine learning,12,2.21
+Automation,Dashboards and reporting,12,2.13
+Excel,SQL,12,2.06
+Generative AI,Python,12,1.7
+Git,SQL,12,1.27
+Code review,TypeScript,11,5.99
+APIs,Full-stack development,11,5.44
+JavaScript,TypeScript,11,5.35
+AWS,Cloud (general),11,4.04
+Machine learning,PyTorch,11,3.92
+Back-end development,JavaScript,11,3.56
+APIs,Cloud (general),11,3.55
+Dashboards and reporting,ETL and pipelines,11,2.9
+AI agents,APIs,11,2.63
+LLMs,Machine learning,11,2.16
+Automation,Troubleshooting,11,2.09
+Python,Tableau,11,1.67
+SQL,Technical documentation,11,1.48
+Azure,Python,11,1.46
+Java,SQL,11,1.26
+Excel,Python,11,0.9
+Python,Troubleshooting,11,0.84
+CI/CD,Full-stack development,10,7.42
+Requirements gathering,SDLC,10,5.89
+JavaScript,React,10,5.15
+Front-end development,JavaScript,10,4.86
+Go,Java,10,4.49
+APIs,Front-end development,10,4.12
+Code review,JavaScript,10,3.5
+Code review,Troubleshooting,10,3.5
+Git,TypeScript,10,3.24
+Dashboards and reporting,Requirements gathering,10,3.14
+APIs,JavaScript,10,2.65
+Technical documentation,Troubleshooting,10,2.65
+Cloud (general),Git,10,2.54
+Code review,Java,10,2.51
+Back-end development,Java,10,2.33
+Git,JavaScript,10,2.08
+Git,Troubleshooting,10,2.08
+Git,LLMs,10,2.01
+Data analysis,SQL,10,1.94
+APIs,Java,10,1.9
+ETL and pipelines,Git,10,1.88
+Python,Statistics,10,1.64
+AWS,SQL,10,1.54
+Go,Python,10,1.52
+Git,Java,10,1.5
+Data quality,Python,10,1.33
+Debugging,Python,10,1.07
+Front-end development,Full-stack development,9,8.17
+JavaScript,Web development,9,6.06
+Back-end development,Full-stack development,9,5.44
+CI/CD,Cloud (general),9,4.36
+APIs,TypeScript,9,3.71
+Back-end development,Cloud (general),9,3.55
+Git,React,9,3.09
+R,SQL,9,2.86
+Debugging,Git,9,2.63
+CI/CD,Java,9,2.57
+Data quality,SQL,9,2.51
+Cloud (general),Java,9,2.46
+Git,Technical documentation,9,1.59
+JavaScript,SQL,9,1.43
+C#,Python,9,1.28
+Front-end development,Python,9,1.07
+.NET,C#,8,13.07
+Data structures and algorithms,System design,8,11.14
+Power BI,Tableau,8,6.67
+Agile,C#,8,5.44
+Azure,Cloud (general),8,5.33
+APIs,Microservices,8,4.95
+CI/CD,Front-end development,8,4.95
+Dashboards and reporting,Data visualization,8,4.67
+APIs,Web development,8,4.57
+Generative AI,LLMs,8,4.51
+AI agents,Generative AI,8,4.22
+Git,Microservices,8,3.89
+C++,Linux,8,3.59
+CI/CD,Code review,8,3.56
+Cloud (general),Code review,8,3.41
+C#,Java,8,3.35
+Agile,Requirements gathering,8,3.14
+Excel,Microsoft 365,8,3.14
+Dashboards and reporting,Power BI,8,3.11
+Full-stack development,Git,8,3.11
+Cloud (general),Troubleshooting,8,3.04
+C++,Code review,8,3.02
+Agile,Troubleshooting,8,2.92
+Microsoft 365,Troubleshooting,8,2.92
+Back-end development,Code review,8,2.9
+Dashboards and reporting,Data analysis,8,2.84
+Java,TypeScript,8,2.79
+Front-end development,Git,8,2.59
+Dashboards and reporting,Excel,8,2.51
+AWS,ETL and pipelines,8,2.18
+Automation,Linux,8,2.03
+Deep learning,Python,8,1.7
+Monitoring,Python,8,1.7
+ETL and pipelines,Java,8,1.62
+Python,Web development,8,1.31
+APIs,Automation,8,1.29
+Automation,Git,8,1.01
+Python,React,8,1.0
+Data analysis,Python,8,0.74
+Full-stack development,React,7,6.73
+APIs,REST APIs,7,6.5
+CI/CD,Microservices,7,6.5
+Microsoft 365,Windows,7,6.5
+C#,TypeScript,7,6.35
+Front-end development,React,7,5.6
+Technical support,Troubleshooting,7,5.57
+AI agents,AI coding tools,7,5.53
+Data structures and algorithms,Debugging,7,5.36
+C#,Code review,7,4.57
+Code review,Generative AI,7,4.57
+Back-end development,Go,7,4.54
+CI/CD,TypeScript,7,4.33
+AWS,Go,7,4.22
+C#,JavaScript,7,4.08
+Full-stack development,JavaScript,7,4.08
+Git,Monitoring,7,4.08
+SDLC,Troubleshooting,7,3.83
+Java,Microservices,7,3.66
+Back-end development,TypeScript,7,3.53
+Code review,Debugging,7,3.43
+C++,Debugging,7,3.3
+LLMs,TypeScript,7,3.29
+Code review,Linux,7,3.27
+Agile,Data analysis,7,3.11
+Agile,Code review,7,2.86
+CI/CD,JavaScript,7,2.78
+C#,Git,7,2.72
+Generative AI,Git,7,2.72
+Machine learning,Research,7,2.66
+Linux,Technical documentation,7,2.47
+Cloud (general),ETL and pipelines,7,2.41
+Code review,ETL and pipelines,7,2.21
+Python,RAG,7,2.13
+APIs,Code review,7,2.08
+Code review,Technical documentation,7,2.08
+AWS,Technical documentation,7,1.79
+Dashboards and reporting,Technical documentation,7,1.73
+Model evaluation,Python,7,1.66
+C++,Git,7,1.57
+Java,Troubleshooting,7,1.57
+Kubernetes,Python,7,1.49
+Automated testing,Python,7,1.36
+AI agents,Git,7,1.32
+Agile,SQL,7,1.3
+Automation,LLMs,7,1.29
+ETL and pipelines,Machine learning,7,1.29
+AI agents,Automation,7,1.2
+Python,Robotics,7,1.07
+Full-stack development,Python,7,0.99
+Python,Research,7,0.99
+Automation,Java,7,0.96
+Git,Machine learning,7,0.95
+APIs,SQL,7,0.94
+Data structures and algorithms,Python,7,0.93
+Automation,Machine learning,7,0.87
+Machine learning,SQL,7,0.73
+Agile,Python,7,0.62
+Microsoft 365,Python,7,0.62
+Jenkins,Microservices,6,20.42
+Docker,Kubernetes,6,14.7
+Node.js,React,6,12.35
+C#,Object-oriented programming,6,9.8
+C,C++,6,9.42
+Data structures and algorithms,Object-oriented programming,6,9.19
+Go,Microservices,6,8.75
+HTML,JavaScript,6,8.75
+AWS,Jenkins,6,8.45
+APIs,Jenkins,6,7.42
+Data warehousing,ETL and pipelines,6,6.77
+Java,Kotlin,6,6.28
+.NET,Agile,6,6.13
+Agile,Object-oriented programming,6,6.13
+Git,Jenkins,6,5.83
+LLMs,Model evaluation,6,5.63
+Back-end development,Object-oriented programming,6,5.44
+Automated testing,Code review,6,5.35
+AI agents,Model evaluation,6,5.27
+Requirements gathering,Test plans,6,5.14
+AI coding tools,LLMs,6,5.07
+AWS,Identity and access,6,5.07
+AWS,Monitoring,6,5.07
+Power BI,R,6,5.0
+React,TypeScript,6,4.8
+CI/CD,Go,6,4.77
+Front-end development,TypeScript,6,4.54
+AI coding tools,APIs,6,4.45
+APIs,Monitoring,6,4.45
+Microsoft 365,PowerPoint,6,4.38
+Cloud (general),Generative AI,6,4.26
+AWS,Microservices,6,4.22
+APIs,System design,6,4.05
+C++,Go,6,4.04
+Computer vision,Machine learning,6,3.8
+C#,C++,6,3.77
+Identity and access,Java,6,3.77
+Cloud (general),TypeScript,6,3.55
+Data quality,Excel,6,3.53
+.NET,Git,6,3.5
+Dashboards and reporting,Tableau,6,3.5
+Debugging,Linux,6,3.5
+Docker,Git,6,3.5
+Deep learning,Machine learning,6,3.42
+Agile,TypeScript,6,3.4
+ETL and pipelines,Tableau,6,3.39
+AWS,Full-stack development,6,3.38
+Data structures and algorithms,Troubleshooting,6,3.28
+Back-end development,React,6,3.2
+APIs,Go,6,3.18
+Automated testing,Git,6,3.18
+Dashboards and reporting,Data quality,6,3.06
+AWS,React,6,2.98
+APIs,C#,6,2.97
+Microsoft 365,Power BI,6,2.92
+Troubleshooting,TypeScript,6,2.92
+Java,Web development,6,2.9
+APIs,Azure,6,2.78
+APIs,Data structures and algorithms,6,2.78
+AI agents,TypeScript,6,2.63
+APIs,React,6,2.62
+Git,Go,6,2.5
+Automation,QA testing,6,2.46
+Data analysis,Requirements gathering,6,2.46
+Data structures and algorithms,Java,6,2.36
+Automation,Tableau,6,2.28
+Cloud (general),JavaScript,6,2.28
+ETL and pipelines,Power BI,6,2.26
+Cloud (general),LLMs,6,2.2
+Azure,Git,6,2.19
+Data structures and algorithms,Git,6,2.19
+CI/CD,ETL and pipelines,6,2.16
+LangChain,Python,6,2.13
+Prompt engineering,Python,6,2.13
+Python,Spark,6,2.13
+Python,scikit-learn,6,2.13
+Front-end development,Java,6,2.09
+SQL,Statistics,6,2.06
+AWS,Code review,6,2.03
+Requirements gathering,Troubleshooting,6,2.02
+Automation,Azure,6,2.0
+Cloud (general),Technical documentation,6,1.94
+Back-end development,LLMs,6,1.88
+JavaScript,Troubleshooting,6,1.88
+Data warehousing,Python,6,1.83
+Distributed systems,Python,6,1.83
+Finance knowledge,Python,6,1.83
+C#,SQL,6,1.78
+AI agents,Back-end development,6,1.76
+Azure,SQL,6,1.67
+Python,REST APIs,6,1.6
+APIs,Troubleshooting,6,1.59
+Agile,Java,6,1.57
+Automation,Power BI,6,1.52
+AI agents,Technical documentation,6,1.44
+APIs,ETL and pipelines,6,1.44
+ETL and pipelines,Technical documentation,6,1.44
+Computer vision,Python,6,1.42
+Automation,Data analysis,6,1.39
+Docker,Python,6,1.28
+Linux,SQL,6,1.27
+Automation,Excel,6,1.23
+CI/CD,SQL,6,1.21
+Code review,SQL,6,1.07
+Requirements gathering,SQL,6,1.03
+Data visualization,Python,6,0.91
+Python,SDLC,6,0.8
+Python,Requirements gathering,6,0.49
+CSS,HTML,5,40.83
+Identity and access,Node.js,5,17.5
+PyTorch,TensorFlow,5,15.31
+PyTorch,scikit-learn,5,12.76
+Distributed systems,Go,5,12.5
+HTML,React,5,12.01
+Generative AI,RAG,5,11.67
+Reinforcement learning,Research,5,10.21
+Technical support,Windows,5,10.12
+C,Linux,5,9.72
+Integration testing,Linux,5,9.72
+CI/CD,Google Cloud,5,9.28
+CI/CD,Jenkins,5,9.28
+CSS,JavaScript,5,8.75
+Microsoft 365,SharePoint,5,8.51
+Bash,Linux,5,8.33
+Containers,Linux,5,8.33
+Code review,Integration testing,5,8.17
+ETL and pipelines,Relational databases,5,7.9
+ETL and pipelines,Snowflake,5,7.9
+Deep learning,PyTorch,5,7.66
+Automated testing,Generative AI,5,7.42
+Business intelligence,Power BI,5,7.29
+AWS,Google Cloud,5,7.04
+LLMs,Prompt engineering,5,7.04
+Code review,Distributed systems,5,7.0
+R,Statistics,5,6.73
+Java,Scala,5,6.28
+R,Tableau,5,6.25
+CI/CD,DevOps,5,6.19
+AWS,Node.js,5,6.03
+Cloud (general),DevOps,5,5.92
+Docker,Linux,5,5.83
+Back-end development,REST APIs,5,5.67
+Automated testing,Debugging,5,5.57
+CI/CD,Identity and access,5,5.57
+CI/CD,Object-oriented programming,5,5.57
+Debugging,System design,5,5.57
+JavaScript,REST APIs,5,5.47
+APIs,PostgreSQL,5,5.3
+Linux,Windows,5,5.3
+Front-end development,Web development,5,5.24
+C#,Data structures and algorithms,5,5.1
+Dashboards and reporting,Data cleaning,5,5.1
+Data structures and algorithms,SDLC,5,4.79
+Machine learning,scikit-learn,5,4.75
+AWS,DevOps,5,4.69
+Agile,Test plans,5,4.64
+Microsoft 365,Technical support,5,4.64
+Generative AI,TypeScript,5,4.54
+Distributed systems,Java,5,4.49
+Finance knowledge,Java,5,4.49
+SQL,Snowflake,5,4.45
+SQL,pandas,5,4.45
+Cloud (general),Microservices,5,4.44
+Object-oriented programming,Troubleshooting,5,4.38
+AWS,Docker,5,4.22
+Power BI,PowerPoint,5,4.17
+APIs,DevOps,5,4.12
+APIs,Model evaluation,5,4.12
+Back-end development,System design,5,4.12
+JavaScript,System design,5,3.98
+Troubleshooting,Windows,5,3.98
+Agile,QA testing,5,3.93
+Debugging,SDLC,5,3.83
+.NET,APIs,5,3.71
+APIs,Identity and access,5,3.71
+APIs,Object-oriented programming,5,3.71
+Data quality,Power BI,5,3.65
+Git,REST APIs,5,3.65
+Machine learning,Reinforcement learning,5,3.56
+Back-end development,Web development,5,3.49
+CI/CD,Data structures and algorithms,5,3.48
+Excel,Tableau,5,3.37
+QA testing,Troubleshooting,5,3.37
+Cloud (general),Data structures and algorithms,5,3.33
+CI/CD,React,5,3.28
+DevOps,Git,5,3.24
+Agile,Data structures and algorithms,5,3.19
+Data warehousing,SQL,5,3.18
+Finance knowledge,SQL,5,3.18
+SQL,VBA,5,3.18
+Machine learning,Model evaluation,5,3.17
+Java,Object-oriented programming,5,3.14
+Go,JavaScript,5,3.13
+Code review,Data structures and algorithms,5,3.06
+Code review,SDLC,5,3.06
+Agile,React,5,3.0
+Cloud (general),Front-end development,5,2.96
+Excel,SDLC,5,2.94
+C#,Troubleshooting,5,2.92
+Git,Identity and access,5,2.92
+Git,Object-oriented programming,5,2.92
+Code review,React,5,2.88
+QA testing,Technical documentation,5,2.86
+Back-end development,Data structures and algorithms,5,2.84
+Business intelligence,SQL,5,2.78
+Code review,Front-end development,5,2.72
+Cloud (general),Debugging,5,2.66
+Git,System design,5,2.65
+AWS,Azure,5,2.64
+Data analysis,Power BI,5,2.54
+APIs,Generative AI,5,2.47
+Azure,ETL and pipelines,5,2.47
+Data quality,ETL and pipelines,5,2.47
+Automated testing,Automation,5,2.42
+Data quality,Technical documentation,5,2.32
+Back-end development,Debugging,5,2.27
+Git,Web development,5,2.24
+ETL and pipelines,Front-end development,5,2.2
+Debugging,JavaScript,5,2.19
+Debugging,Troubleshooting,5,2.19
+Machine learning,Statistics,5,2.19
+Python,Relational databases,5,2.13
+Python,SAS,5,2.13
+Python,Snowflake,5,2.13
+Python,TensorFlow,5,2.13
+Python,pandas,5,2.13
+Linux,Troubleshooting,5,2.08
+Cloud (general),Requirements gathering,5,2.05
+Machine learning,Robotics,5,2.03
+AWS,Linux,5,2.01
+Agile,C++,5,1.96
+Generative AI,Machine learning,5,1.9
+Java,React,5,1.85
+Agile,JavaScript,5,1.82
+Excel,Requirements gathering,5,1.81
+C,Python,5,1.78
+Data quality,Machine learning,5,1.78
+Integration testing,Python,5,1.78
+NLP,Python,5,1.78
+Power BI,Technical documentation,5,1.77
+AI agents,Cloud (general),5,1.72
+Code review,LLMs,5,1.69
+Automation,Data quality,5,1.66
+PowerPoint,SQL,5,1.59
+AI agents,Code review,5,1.58
+APIs,Agile,5,1.55
+Microsoft 365,Technical documentation,5,1.55
+Bash,Python,5,1.52
+PostgreSQL,Python,5,1.52
+Python,VBA,5,1.52
+AWS,JavaScript,5,1.51
+Generative AI,SQL,5,1.48
+AWS,LLMs,5,1.46
+Back-end development,ETL and pipelines,5,1.46
+Excel,Technical documentation,5,1.43
+Agile,Git,5,1.22
+Automation,Cloud (general),5,1.16
+APIs,Technical documentation,5,1.12
+AI coding tools,Python,5,1.07
+Object-oriented programming,Python,5,1.07
+Automation,Requirements gathering,5,1.02
+Cloud (general),SQL,5,0.97
+Java,Technical documentation,5,0.95
+AWS,Automation,5,0.92
+Back-end development,SQL,5,0.82
+SQL,Troubleshooting,5,0.8
+PowerPoint,Python,5,0.76

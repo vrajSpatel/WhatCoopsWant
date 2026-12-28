@@ -1,0 +1,1452 @@
+role_group,company_type,city,skill,category,postings
+Business and Product,Banks,Toronto,Agile,practices,4
+Business and Product,Banks,Toronto,Communication,soft skills,4
+Business and Product,Banks,Toronto,Compliance,practices,1
+Business and Product,Banks,Toronto,Dashboards and reporting,data,2
+Business and Product,Banks,Toronto,Data analysis,data,4
+Business and Product,Banks,Toronto,Data cleaning,data,1
+Business and Product,Banks,Toronto,Data visualization,data,2
+Business and Product,Banks,Toronto,Excel,data,1
+Business and Product,Banks,Toronto,Finance knowledge,practices,1
+Business and Product,Banks,Toronto,Forecasting,data,1
+Business and Product,Banks,Toronto,Jira,practices,1
+Business and Product,Banks,Toronto,Microsoft 365,practices,1
+Business and Product,Banks,Toronto,PowerPoint,practices,1
+Business and Product,Banks,Toronto,Requirements gathering,practices,5
+Business and Product,Banks,Toronto,Stakeholder management,soft skills,4
+Business and Product,Banks,Toronto,Technical documentation,practices,1
+Business and Product,Banks,Toronto,Test plans,testing,4
+Business and Product,Banks,Toronto,Unit testing,testing,1
+Business and Product,Everyone else,Calgary,Analytical thinking,soft skills,1
+Business and Product,Everyone else,Calgary,Business intelligence,data,1
+Business and Product,Everyone else,Calgary,Communication,soft skills,1
+Business and Product,Everyone else,Calgary,Data analysis,data,1
+Business and Product,Everyone else,Calgary,Problem solving,soft skills,1
+Business and Product,Everyone else,Calgary,Requirements gathering,practices,1
+Business and Product,Everyone else,Calgary,SDLC,practices,1
+Business and Product,Everyone else,Calgary,Stakeholder management,soft skills,1
+Business and Product,Everyone else,Calgary,Technical documentation,practices,2
+Business and Product,Everyone else,Calgary,User acceptance testing,testing,1
+Business and Product,Everyone else,Montreal,AI agents,ai,1
+Business and Product,Everyone else,Montreal,Communication,soft skills,1
+Business and Product,Everyone else,Montreal,Curiosity and learning,soft skills,1
+Business and Product,Everyone else,Montreal,Requirements gathering,practices,1
+Business and Product,Everyone else,Montreal,Stakeholder management,soft skills,1
+Business and Product,Everyone else,Multiple cities,Agile,practices,1
+Business and Product,Everyone else,Multiple cities,Analytical thinking,soft skills,1
+Business and Product,Everyone else,Multiple cities,Communication,soft skills,1
+Business and Product,Everyone else,Multiple cities,Curiosity and learning,soft skills,1
+Business and Product,Everyone else,Multiple cities,Initiative,soft skills,1
+Business and Product,Everyone else,Multiple cities,Problem solving,soft skills,1
+Business and Product,Everyone else,Multiple cities,Process improvement,practices,1
+Business and Product,Everyone else,Multiple cities,QA testing,testing,1
+Business and Product,Everyone else,Multiple cities,Requirements gathering,practices,1
+Business and Product,Everyone else,Multiple cities,Stakeholder management,soft skills,1
+Business and Product,Everyone else,Multiple cities,Technical documentation,practices,1
+Business and Product,Everyone else,Multiple cities,User acceptance testing,testing,1
+Business and Product,Everyone else,Other cities,Compliance,practices,1
+Business and Product,Everyone else,Other cities,Dashboards and reporting,data,1
+Business and Product,Everyone else,Other cities,JavaScript,languages,1
+Business and Product,Everyone else,Other cities,Microsoft 365,practices,1
+Business and Product,Everyone else,Other cities,Python,languages,1
+Business and Product,Everyone else,Other cities,Requirements gathering,practices,1
+Business and Product,Everyone else,Other cities,SQL,languages,1
+Business and Product,Everyone else,Other cities,Test plans,testing,1
+Business and Product,Everyone else,Other cities,User acceptance testing,testing,1
+Business and Product,Tech companies,Not stated,Automation,practices,1
+Business and Product,Tech companies,Not stated,Microsoft 365,practices,1
+Business and Product,Tech companies,Not stated,Process improvement,practices,1
+Business and Product,Tech companies,Not stated,Technical documentation,practices,1
+Business and Product,Tech companies,Not stated,Troubleshooting,practices,1
+Business and Product,Tech companies,Toronto,Agile,practices,1
+Business and Product,Tech companies,Toronto,Automation,practices,1
+Business and Product,Tech companies,Toronto,Dashboards and reporting,data,1
+Business and Product,Tech companies,Toronto,Data quality,data,1
+Business and Product,Tech companies,Toronto,Jira,practices,1
+Business and Product,Tech companies,Toronto,LangChain,ai,1
+Business and Product,Tech companies,Toronto,Oracle,data,1
+Business and Product,Tech companies,Toronto,Python,languages,1
+Business and Product,Tech companies,Toronto,Requirements gathering,practices,1
+Business and Product,Tech companies,Toronto,SQL,languages,1
+Business and Product,Tech companies,Toronto,Technical support,practices,1
+Business and Product,Tech companies,Toronto,UiPath and RPA,frameworks,1
+Data Analytics,Banks,Bedford,Agile,practices,1
+Data Analytics,Banks,Bedford,Communication,soft skills,1
+Data Analytics,Banks,Bedford,Excel,data,1
+Data Analytics,Banks,Bedford,PowerPoint,practices,1
+Data Analytics,Banks,Bedford,Process improvement,practices,1
+Data Analytics,Banks,Bedford,SQL,languages,1
+Data Analytics,Banks,Bedford,Stakeholder management,soft skills,1
+Data Analytics,Banks,Other cities,Attention to detail,soft skills,1
+Data Analytics,Banks,Other cities,Communication,soft skills,1
+Data Analytics,Banks,Other cities,Customer service,soft skills,1
+Data Analytics,Banks,Other cities,Dashboards and reporting,data,1
+Data Analytics,Banks,Other cities,Data quality,data,1
+Data Analytics,Banks,Other cities,Excel,data,1
+Data Analytics,Banks,Other cities,Process improvement,practices,1
+Data Analytics,Banks,Other cities,Salesforce,frameworks,1
+Data Analytics,Banks,Other cities,Stakeholder management,soft skills,1
+Data Analytics,Banks,Toronto,AI agents,ai,1
+Data Analytics,Banks,Toronto,AI coding tools,ai,1
+Data Analytics,Banks,Toronto,AWS,cloud,2
+Data Analytics,Banks,Toronto,Agile,practices,1
+Data Analytics,Banks,Toronto,Analytical thinking,soft skills,2
+Data Analytics,Banks,Toronto,Automated testing,testing,1
+Data Analytics,Banks,Toronto,Automation,practices,6
+Data Analytics,Banks,Toronto,Business intelligence,data,3
+Data Analytics,Banks,Toronto,Code review,practices,1
+Data Analytics,Banks,Toronto,Communication,soft skills,2
+Data Analytics,Banks,Toronto,Dashboards and reporting,data,8
+Data Analytics,Banks,Toronto,Data analysis,data,3
+Data Analytics,Banks,Toronto,Data cleaning,data,5
+Data Analytics,Banks,Toronto,Data modelling,data,1
+Data Analytics,Banks,Toronto,Data quality,data,3
+Data Analytics,Banks,Toronto,Data visualization,data,3
+Data Analytics,Banks,Toronto,Data warehousing,data,4
+Data Analytics,Banks,Toronto,ETL and pipelines,data,6
+Data Analytics,Banks,Toronto,Excel,data,5
+Data Analytics,Banks,Toronto,Generative AI,ai,1
+Data Analytics,Banks,Toronto,Git,practices,1
+Data Analytics,Banks,Toronto,Hadoop,data,1
+Data Analytics,Banks,Toronto,LLMs,ai,1
+Data Analytics,Banks,Toronto,Machine learning,ai,2
+Data Analytics,Banks,Toronto,Microsoft 365,practices,4
+Data Analytics,Banks,Toronto,Monitoring,cloud,1
+Data Analytics,Banks,Toronto,MySQL,data,1
+Data Analytics,Banks,Toronto,Power BI,data,7
+Data Analytics,Banks,Toronto,PowerPoint,practices,3
+Data Analytics,Banks,Toronto,Process improvement,practices,1
+Data Analytics,Banks,Toronto,Project management,practices,1
+Data Analytics,Banks,Toronto,Prompt engineering,ai,1
+Data Analytics,Banks,Toronto,Python,languages,9
+Data Analytics,Banks,Toronto,Qlik,data,1
+Data Analytics,Banks,Toronto,R,languages,4
+Data Analytics,Banks,Toronto,Relational databases,data,1
+Data Analytics,Banks,Toronto,Requirements gathering,practices,3
+Data Analytics,Banks,Toronto,Risk management,practices,1
+Data Analytics,Banks,Toronto,SAS,languages,3
+Data Analytics,Banks,Toronto,SDLC,practices,2
+Data Analytics,Banks,Toronto,SQL,languages,9
+Data Analytics,Banks,Toronto,SQL Server,data,1
+Data Analytics,Banks,Toronto,Snowflake,data,1
+Data Analytics,Banks,Toronto,Statistics,data,1
+Data Analytics,Banks,Toronto,Tableau,data,8
+Data Analytics,Banks,Toronto,Teamwork,soft skills,2
+Data Analytics,Banks,Toronto,Technical documentation,practices,1
+Data Analytics,Banks,Toronto,VBA,languages,2
+Data Analytics,Banks,Vancouver,Excel,data,1
+Data Analytics,Banks,Vancouver,French,soft skills,1
+Data Analytics,Banks,Vancouver,PowerPoint,practices,1
+Data Analytics,Banks,Vancouver,Python,languages,1
+Data Analytics,Banks,Vancouver,SQL,languages,1
+Data Analytics,Banks,Vancouver,Salesforce,frameworks,1
+Data Analytics,Banks,Vancouver,Tableau,data,1
+Data Analytics,Everyone else,Calgary,Analytical thinking,soft skills,3
+Data Analytics,Everyone else,Calgary,Attention to detail,soft skills,2
+Data Analytics,Everyone else,Calgary,Communication,soft skills,1
+Data Analytics,Everyone else,Calgary,Data analysis,data,2
+Data Analytics,Everyone else,Calgary,Data quality,data,1
+Data Analytics,Everyone else,Calgary,Excel,data,2
+Data Analytics,Everyone else,Calgary,Microsoft 365,practices,1
+Data Analytics,Everyone else,Calgary,PowerPoint,practices,1
+Data Analytics,Everyone else,Calgary,Process improvement,practices,1
+Data Analytics,Everyone else,Calgary,SAP,frameworks,1
+Data Analytics,Everyone else,Calgary,SharePoint,frameworks,1
+Data Analytics,Everyone else,Calgary,Teamwork,soft skills,2
+Data Analytics,Everyone else,Calgary,Technical documentation,practices,1
+Data Analytics,Everyone else,Montreal,Business intelligence,data,1
+Data Analytics,Everyone else,Montreal,Data modelling,data,1
+Data Analytics,Everyone else,Montreal,Data quality,data,1
+Data Analytics,Everyone else,Montreal,Excel,data,1
+Data Analytics,Everyone else,Montreal,French,soft skills,1
+Data Analytics,Everyone else,Montreal,Microsoft 365,practices,1
+Data Analytics,Everyone else,Montreal,Microsoft Copilot,ai,1
+Data Analytics,Everyone else,Montreal,Power BI,data,1
+Data Analytics,Everyone else,Multiple cities,Attention to detail,soft skills,1
+Data Analytics,Everyone else,Multiple cities,Data governance,data,1
+Data Analytics,Everyone else,Multiple cities,Data quality,data,1
+Data Analytics,Everyone else,Multiple cities,Finance knowledge,practices,1
+Data Analytics,Everyone else,Multiple cities,French,soft skills,1
+Data Analytics,Everyone else,Multiple cities,Looker,data,1
+Data Analytics,Everyone else,Multiple cities,Power BI,data,1
+Data Analytics,Everyone else,Multiple cities,Python,languages,1
+Data Analytics,Everyone else,Multiple cities,SQL,languages,1
+Data Analytics,Everyone else,Multiple cities,Teamwork,soft skills,1
+Data Analytics,Everyone else,Multiple cities,Technical documentation,practices,1
+Data Analytics,Everyone else,Not stated,Dashboards and reporting,data,1
+Data Analytics,Everyone else,Other cities,Attention to detail,soft skills,1
+Data Analytics,Everyone else,Other cities,Automation,practices,1
+Data Analytics,Everyone else,Other cities,Business intelligence,data,2
+Data Analytics,Everyone else,Other cities,Dashboards and reporting,data,3
+Data Analytics,Everyone else,Other cities,Data analysis,data,2
+Data Analytics,Everyone else,Other cities,Data visualization,data,1
+Data Analytics,Everyone else,Other cities,Excel,data,2
+Data Analytics,Everyone else,Other cities,Forecasting,data,1
+Data Analytics,Everyone else,Other cities,French,soft skills,1
+Data Analytics,Everyone else,Other cities,Organization,soft skills,1
+Data Analytics,Everyone else,Other cities,Power BI,data,3
+Data Analytics,Everyone else,Other cities,SQL,languages,2
+Data Analytics,Everyone else,Other cities,Statistics,data,1
+Data Analytics,Everyone else,Toronto,Dashboards and reporting,data,1
+Data Analytics,Everyone else,Toronto,Data cleaning,data,1
+Data Analytics,Everyone else,Toronto,Data quality,data,1
+Data Analytics,Everyone else,Toronto,Data visualization,data,1
+Data Analytics,Everyone else,Toronto,ETL and pipelines,data,1
+Data Analytics,Everyone else,Toronto,Excel,data,2
+Data Analytics,Everyone else,Toronto,Forecasting,data,1
+Data Analytics,Everyone else,Toronto,Front-end development,practices,1
+Data Analytics,Everyone else,Toronto,Git,practices,1
+Data Analytics,Everyone else,Toronto,Machine learning,ai,1
+Data Analytics,Everyone else,Toronto,Power BI,data,2
+Data Analytics,Everyone else,Toronto,Python,languages,3
+Data Analytics,Everyone else,Toronto,R,languages,2
+Data Analytics,Everyone else,Toronto,SQL,languages,3
+Data Analytics,Everyone else,Toronto,Statistics,data,1
+Data Analytics,Everyone else,Toronto,Tableau,data,1
+Data Analytics,Everyone else,Toronto,Technical documentation,practices,1
+Data Analytics,Everyone else,Toronto,pandas,data,1
+Data Analytics,Everyone else,Toronto,scikit-learn,ai,1
+Data Analytics,Tech companies,Toronto,A/B testing,data,1
+Data Analytics,Tech companies,Toronto,Dashboards and reporting,data,1
+Data Analytics,Tech companies,Toronto,Data analysis,data,1
+Data Analytics,Tech companies,Toronto,Debugging,testing,1
+Data Analytics,Tech companies,Toronto,ETL and pipelines,data,1
+Data Analytics,Tech companies,Toronto,SQL,languages,1
+Data Analytics,Tech companies,Toronto,Stakeholder management,soft skills,1
+Data Analytics,Tech companies,Vancouver,Data analysis,data,1
+Data Analytics,Tech companies,Vancouver,SQL,languages,1
+Data Analytics,Tech companies,Vancouver,Tableau,data,1
+Data Engineering,Banks,Toronto,.NET,frameworks,1
+Data Engineering,Banks,Toronto,APIs,practices,1
+Data Engineering,Banks,Toronto,AWS,cloud,1
+Data Engineering,Banks,Toronto,Analytical thinking,soft skills,1
+Data Engineering,Banks,Toronto,Automation,practices,2
+Data Engineering,Banks,Toronto,Communication,soft skills,1
+Data Engineering,Banks,Toronto,Dashboards and reporting,data,2
+Data Engineering,Banks,Toronto,Data analysis,data,1
+Data Engineering,Banks,Toronto,Data governance,data,1
+Data Engineering,Banks,Toronto,Data modelling,data,1
+Data Engineering,Banks,Toronto,Data visualization,data,1
+Data Engineering,Banks,Toronto,Data warehousing,data,1
+Data Engineering,Banks,Toronto,ETL and pipelines,data,2
+Data Engineering,Banks,Toronto,Excel,data,1
+Data Engineering,Banks,Toronto,Git,practices,1
+Data Engineering,Banks,Toronto,Java,languages,1
+Data Engineering,Banks,Toronto,Linux,cloud,1
+Data Engineering,Banks,Toronto,Machine learning,ai,1
+Data Engineering,Banks,Toronto,Power Automate,frameworks,1
+Data Engineering,Banks,Toronto,Power BI,data,1
+Data Engineering,Banks,Toronto,Python,languages,2
+Data Engineering,Banks,Toronto,SQL,languages,2
+Data Engineering,Banks,Toronto,Snowflake,data,1
+Data Engineering,Banks,Toronto,Tableau,data,1
+Data Engineering,Banks,Toronto,Technical documentation,practices,1
+Data Engineering,Banks,Toronto,Troubleshooting,practices,1
+Data Engineering,Banks,Toronto,UiPath and RPA,frameworks,1
+Data Engineering,Banks,Toronto,VBA,languages,1
+Data Engineering,Banks,Toronto,dbt,data,1
+Data Engineering,Everyone else,Calgary,Azure,cloud,1
+Data Engineering,Everyone else,Calgary,Code review,practices,1
+Data Engineering,Everyone else,Calgary,Confluence,practices,1
+Data Engineering,Everyone else,Calgary,Dashboards and reporting,data,1
+Data Engineering,Everyone else,Calgary,Data quality,data,1
+Data Engineering,Everyone else,Calgary,ETL and pipelines,data,2
+Data Engineering,Everyone else,Calgary,Git,practices,1
+Data Engineering,Everyone else,Calgary,Kafka,data,1
+Data Engineering,Everyone else,Calgary,Kubernetes,cloud,1
+Data Engineering,Everyone else,Calgary,Machine learning,ai,1
+Data Engineering,Everyone else,Calgary,Monitoring,cloud,1
+Data Engineering,Everyone else,Calgary,Power BI,data,1
+Data Engineering,Everyone else,Calgary,Python,languages,2
+Data Engineering,Everyone else,Calgary,SQL,languages,2
+Data Engineering,Everyone else,Calgary,Snowflake,data,1
+Data Engineering,Everyone else,Calgary,Technical documentation,practices,1
+Data Engineering,Everyone else,Calgary,Troubleshooting,practices,1
+Data Engineering,Everyone else,Montreal,Automation,practices,1
+Data Engineering,Everyone else,Montreal,Azure,cloud,1
+Data Engineering,Everyone else,Montreal,Bash,languages,1
+Data Engineering,Everyone else,Montreal,Cloud (general),cloud,1
+Data Engineering,Everyone else,Montreal,Databricks,data,1
+Data Engineering,Everyone else,Montreal,ETL and pipelines,data,1
+Data Engineering,Everyone else,Montreal,French,soft skills,1
+Data Engineering,Everyone else,Montreal,Java,languages,1
+Data Engineering,Everyone else,Montreal,JavaScript,languages,1
+Data Engineering,Everyone else,Montreal,Python,languages,1
+Data Engineering,Everyone else,Montreal,SQL,languages,1
+Data Engineering,Everyone else,Montreal,Scala,languages,1
+Data Engineering,Everyone else,Other cities,AWS,cloud,1
+Data Engineering,Everyone else,Other cities,Automation,practices,1
+Data Engineering,Everyone else,Other cities,Code review,practices,1
+Data Engineering,Everyone else,Other cities,Dashboards and reporting,data,1
+Data Engineering,Everyone else,Other cities,Data quality,data,1
+Data Engineering,Everyone else,Other cities,Data visualization,data,1
+Data Engineering,Everyone else,Other cities,ETL and pipelines,data,1
+Data Engineering,Everyone else,Other cities,Git,practices,1
+Data Engineering,Everyone else,Other cities,Linux,cloud,1
+Data Engineering,Everyone else,Other cities,Monitoring,cloud,1
+Data Engineering,Everyone else,Other cities,Python,languages,1
+Data Engineering,Everyone else,Other cities,Relational databases,data,1
+Data Engineering,Everyone else,Other cities,SQL,languages,1
+Data Engineering,Everyone else,Other cities,Technical documentation,practices,1
+Data Engineering,Tech companies,Not stated,Automation,practices,1
+Data Engineering,Tech companies,Not stated,Data modelling,data,1
+Data Engineering,Tech companies,Not stated,ETL and pipelines,data,1
+Data Engineering,Tech companies,Not stated,Python,languages,2
+Data Engineering,Tech companies,Not stated,SQL,languages,2
+Data Engineering,Tech companies,Toronto,CI/CD,cloud,1
+Data Engineering,Tech companies,Toronto,Data quality,data,1
+Data Engineering,Tech companies,Toronto,Databricks,data,1
+Data Engineering,Tech companies,Toronto,DevOps,cloud,1
+Data Engineering,Tech companies,Toronto,ETL and pipelines,data,1
+Data Engineering,Tech companies,Toronto,Google Cloud,cloud,1
+Data Engineering,Tech companies,Toronto,Machine learning,ai,1
+Data Engineering,Tech companies,Toronto,Python,languages,1
+Data Engineering,Tech companies,Toronto,SQL,languages,1
+Data Engineering,Tech companies,Toronto,Snowflake,data,1
+Data Engineering,Tech companies,Toronto,Terraform,cloud,1
+Data Engineering,Tech companies,Toronto,dbt,data,1
+Data Science,Banks,Other cities,Analytical thinking,soft skills,1
+Data Science,Banks,Other cities,Communication,soft skills,1
+Data Science,Banks,Other cities,MATLAB,languages,1
+Data Science,Banks,Other cities,Python,languages,1
+Data Science,Banks,Other cities,R,languages,1
+Data Science,Banks,Other cities,Risk management,practices,1
+Data Science,Banks,Other cities,SAS,languages,1
+Data Science,Banks,Other cities,SQL,languages,1
+Data Science,Banks,Other cities,Statistics,data,1
+Data Science,Banks,Other cities,Technical documentation,practices,1
+Data Science,Banks,Other cities,VBA,languages,1
+Data Science,Banks,Toronto,AI agents,ai,1
+Data Science,Banks,Toronto,Agile,practices,1
+Data Science,Banks,Toronto,Automation,practices,4
+Data Science,Banks,Toronto,Bash,languages,1
+Data Science,Banks,Toronto,Communication,soft skills,2
+Data Science,Banks,Toronto,Data analysis,data,2
+Data Science,Banks,Toronto,Data cleaning,data,1
+Data Science,Banks,Toronto,Data quality,data,2
+Data Science,Banks,Toronto,Data visualization,data,1
+Data Science,Banks,Toronto,Data warehousing,data,1
+Data Science,Banks,Toronto,Deep learning,ai,1
+Data Science,Banks,Toronto,ETL and pipelines,data,1
+Data Science,Banks,Toronto,Git,practices,1
+Data Science,Banks,Toronto,Hadoop,data,1
+Data Science,Banks,Toronto,LLMs,ai,1
+Data Science,Banks,Toronto,Linux,cloud,1
+Data Science,Banks,Toronto,Machine learning,ai,4
+Data Science,Banks,Toronto,Microsoft 365,practices,1
+Data Science,Banks,Toronto,NLP,ai,1
+Data Science,Banks,Toronto,Power BI,data,1
+Data Science,Banks,Toronto,Python,languages,6
+Data Science,Banks,Toronto,R,languages,2
+Data Science,Banks,Toronto,Risk management,practices,2
+Data Science,Banks,Toronto,SAS,languages,1
+Data Science,Banks,Toronto,SQL,languages,3
+Data Science,Banks,Toronto,Spark,data,1
+Data Science,Banks,Toronto,Statistics,data,3
+Data Science,Banks,Toronto,Tableau,data,1
+Data Science,Banks,Toronto,Teamwork,soft skills,1
+Data Science,Banks,Toronto,Technical documentation,practices,2
+Data Science,Everyone else,Montreal,Cloud (general),cloud,1
+Data Science,Everyone else,Montreal,Data visualization,data,1
+Data Science,Everyone else,Montreal,Flask,frameworks,1
+Data Science,Everyone else,Montreal,Generative AI,ai,1
+Data Science,Everyone else,Montreal,Machine learning,ai,1
+Data Science,Everyone else,Montreal,NLP,ai,1
+Data Science,Everyone else,Montreal,Python,languages,1
+Data Science,Everyone else,Montreal,R,languages,1
+Data Science,Everyone else,Montreal,Statistics,data,1
+Data Science,Everyone else,Vancouver,Analytical thinking,soft skills,1
+Data Science,Everyone else,Vancouver,Communication,soft skills,1
+Data Science,Everyone else,Vancouver,Initiative,soft skills,1
+Data Science,Everyone else,Vancouver,Organization,soft skills,1
+Data Science,Everyone else,Vancouver,Statistics,data,1
+Data Science,Everyone else,Vancouver,Teamwork,soft skills,1
+Data Science,Tech companies,Toronto,A/B testing,data,1
+Data Science,Tech companies,Toronto,Automation,practices,1
+Data Science,Tech companies,Toronto,Communication,soft skills,2
+Data Science,Tech companies,Toronto,Dashboards and reporting,data,1
+Data Science,Tech companies,Toronto,Data analysis,data,1
+Data Science,Tech companies,Toronto,ETL and pipelines,data,1
+Data Science,Tech companies,Toronto,Generative AI,ai,1
+Data Science,Tech companies,Toronto,LangChain,ai,1
+Data Science,Tech companies,Toronto,Machine learning,ai,1
+Data Science,Tech companies,Toronto,NumPy,data,2
+Data Science,Tech companies,Toronto,PyTorch,ai,1
+Data Science,Tech companies,Toronto,Python,languages,3
+Data Science,Tech companies,Toronto,R,languages,1
+Data Science,Tech companies,Toronto,RAG,ai,1
+Data Science,Tech companies,Toronto,SQL,languages,2
+Data Science,Tech companies,Toronto,Statistics,data,1
+Data Science,Tech companies,Toronto,TensorFlow,ai,1
+Data Science,Tech companies,Toronto,pandas,data,1
+Data Science,Tech companies,Toronto,scikit-learn,ai,1
+DevOps and Cloud,Banks,Other cities,Automation,practices,1
+DevOps and Cloud,Banks,Other cities,Kubernetes,cloud,1
+DevOps and Cloud,Banks,Other cities,Linux,cloud,1
+DevOps and Cloud,Banks,Other cities,Monitoring,cloud,1
+DevOps and Cloud,Banks,Other cities,Oracle,data,1
+DevOps and Cloud,Banks,Other cities,PostgreSQL,data,1
+DevOps and Cloud,Banks,Other cities,Python,languages,1
+DevOps and Cloud,Banks,Other cities,SQL,languages,1
+DevOps and Cloud,Tech companies,Montreal,AWS,cloud,1
+DevOps and Cloud,Tech companies,Montreal,CI/CD,cloud,1
+DevOps and Cloud,Tech companies,Montreal,Cloud (general),cloud,1
+DevOps and Cloud,Tech companies,Montreal,DevOps,cloud,1
+DevOps and Cloud,Tech companies,Montreal,Docker,cloud,1
+DevOps and Cloud,Tech companies,Montreal,Git,practices,1
+DevOps and Cloud,Tech companies,Montreal,Infrastructure as code,cloud,1
+DevOps and Cloud,Tech companies,Montreal,Java,languages,1
+DevOps and Cloud,Tech companies,Montreal,Kubernetes,cloud,1
+DevOps and Cloud,Tech companies,Montreal,Python,languages,1
+DevOps and Cloud,Tech companies,Montreal,Terraform,cloud,1
+DevOps and Cloud,Tech companies,Other cities,AWS,cloud,1
+DevOps and Cloud,Tech companies,Other cities,Communication,soft skills,1
+DevOps and Cloud,Tech companies,Other cities,Curiosity and learning,soft skills,1
+DevOps and Cloud,Tech companies,Other cities,DevOps,cloud,1
+DevOps and Cloud,Tech companies,Other cities,Docker,cloud,1
+DevOps and Cloud,Tech companies,Other cities,Git,practices,1
+DevOps and Cloud,Tech companies,Other cities,Linux,cloud,1
+DevOps and Cloud,Tech companies,Other cities,Technical documentation,practices,1
+DevOps and Cloud,Tech companies,Other cities,Troubleshooting,practices,1
+DevOps and Cloud,Tech companies,Waterloo,Automated testing,testing,1
+DevOps and Cloud,Tech companies,Waterloo,Automation,practices,1
+DevOps and Cloud,Tech companies,Waterloo,Bash,languages,1
+DevOps and Cloud,Tech companies,Waterloo,Containers,cloud,1
+DevOps and Cloud,Tech companies,Waterloo,Git,practices,1
+DevOps and Cloud,Tech companies,Waterloo,Linux,cloud,1
+DevOps and Cloud,Tech companies,Waterloo,Machine learning,ai,1
+DevOps and Cloud,Tech companies,Waterloo,Python,languages,1
+Field and Sales Engineering,Tech companies,Other cities,Automation,practices,1
+Field and Sales Engineering,Tech companies,Other cities,Communication,soft skills,1
+Field and Sales Engineering,Tech companies,Other cities,Data structures and algorithms,practices,1
+Field and Sales Engineering,Tech companies,Other cities,ETL and pipelines,data,1
+Field and Sales Engineering,Tech companies,Other cities,Java,languages,2
+Field and Sales Engineering,Tech companies,Other cities,Kubernetes,cloud,1
+Field and Sales Engineering,Tech companies,Other cities,PowerPoint,practices,1
+Field and Sales Engineering,Tech companies,Other cities,Python,languages,1
+Field and Sales Engineering,Tech companies,Other cities,Scala,languages,2
+IT Support,Everyone else,Calgary,Automation,practices,2
+IT Support,Everyone else,Calgary,Azure,cloud,2
+IT Support,Everyone else,Calgary,Cloud (general),cloud,1
+IT Support,Everyone else,Calgary,Communication,soft skills,1
+IT Support,Everyone else,Calgary,Customer service,soft skills,1
+IT Support,Everyone else,Calgary,Excel,data,1
+IT Support,Everyone else,Calgary,ITIL,practices,1
+IT Support,Everyone else,Calgary,Identity and access,practices,1
+IT Support,Everyone else,Calgary,JavaScript,languages,1
+IT Support,Everyone else,Calgary,Networking,cloud,2
+IT Support,Everyone else,Calgary,PowerShell,languages,1
+IT Support,Everyone else,Calgary,Project management,practices,1
+IT Support,Everyone else,Calgary,Requirements gathering,practices,1
+IT Support,Everyone else,Calgary,SAP,frameworks,1
+IT Support,Everyone else,Calgary,ServiceNow,frameworks,1
+IT Support,Everyone else,Calgary,SharePoint,frameworks,1
+IT Support,Everyone else,Calgary,Teamwork,soft skills,2
+IT Support,Everyone else,Calgary,Technical support,practices,2
+IT Support,Everyone else,Calgary,Troubleshooting,practices,2
+IT Support,Everyone else,Calgary,Virtualization,cloud,1
+IT Support,Everyone else,Calgary,Windows,cloud,1
+IT Support,Everyone else,Calgary,iOS development,frameworks,1
+IT Support,Everyone else,Markham,Technical support,practices,1
+IT Support,Everyone else,Not stated,Communication,soft skills,1
+IT Support,Everyone else,Not stated,Data quality,data,1
+IT Support,Everyone else,Not stated,GIS,data,1
+IT Support,Everyone else,Not stated,Microsoft 365,practices,2
+IT Support,Everyone else,Not stated,Networking,cloud,1
+IT Support,Everyone else,Not stated,SharePoint,frameworks,1
+IT Support,Everyone else,Not stated,Technical support,practices,2
+IT Support,Everyone else,Not stated,Troubleshooting,practices,2
+IT Support,Everyone else,Not stated,Windows,cloud,2
+IT Support,Everyone else,Other cities,Microsoft 365,practices,3
+IT Support,Everyone else,Other cities,Organization,soft skills,1
+IT Support,Everyone else,Other cities,Power Apps,frameworks,1
+IT Support,Everyone else,Other cities,SharePoint,frameworks,2
+IT Support,Everyone else,Other cities,Teamwork,soft skills,1
+IT Support,Everyone else,Other cities,Technical support,practices,1
+IT Support,Everyone else,Other cities,Windows,cloud,2
+IT Support,Everyone else,Toronto,Automation,practices,1
+IT Support,Everyone else,Toronto,Azure,cloud,1
+IT Support,Everyone else,Toronto,Bash,languages,1
+IT Support,Everyone else,Toronto,Communication,soft skills,1
+IT Support,Everyone else,Toronto,Customer service,soft skills,2
+IT Support,Everyone else,Toronto,Cybersecurity,practices,1
+IT Support,Everyone else,Toronto,Excel,data,1
+IT Support,Everyone else,Toronto,Identity and access,practices,1
+IT Support,Everyone else,Toronto,Jira,practices,1
+IT Support,Everyone else,Toronto,Linux,cloud,1
+IT Support,Everyone else,Toronto,Microsoft 365,practices,3
+IT Support,Everyone else,Toronto,Oracle,data,1
+IT Support,Everyone else,Toronto,Power Apps,frameworks,1
+IT Support,Everyone else,Toronto,Power BI,data,1
+IT Support,Everyone else,Toronto,PowerPoint,practices,1
+IT Support,Everyone else,Toronto,PowerShell,languages,2
+IT Support,Everyone else,Toronto,Python,languages,1
+IT Support,Everyone else,Toronto,R,languages,1
+IT Support,Everyone else,Toronto,SharePoint,frameworks,1
+IT Support,Everyone else,Toronto,Technical documentation,practices,1
+IT Support,Everyone else,Toronto,Technical support,practices,3
+IT Support,Everyone else,Toronto,Troubleshooting,practices,2
+IT Support,Everyone else,Toronto,VBA,languages,1
+IT Support,Everyone else,Toronto,Windows,cloud,2
+IT Support,Tech companies,Toronto,Automation,practices,1
+IT Support,Tech companies,Toronto,Bash,languages,1
+IT Support,Tech companies,Toronto,Communication,soft skills,1
+IT Support,Tech companies,Toronto,Identity and access,practices,1
+IT Support,Tech companies,Toronto,Linux,cloud,1
+IT Support,Tech companies,Toronto,PowerShell,languages,1
+IT Support,Tech companies,Toronto,Technical documentation,practices,1
+IT Support,Tech companies,Toronto,Technical support,practices,1
+IT Support,Tech companies,Toronto,Troubleshooting,practices,1
+IT Support,Tech companies,Toronto,Windows,cloud,1
+Machine Learning and AI,Banks,Montreal,AI agents,ai,1
+Machine Learning and AI,Banks,Montreal,Analytical thinking,soft skills,1
+Machine Learning and AI,Banks,Montreal,Generative AI,ai,1
+Machine Learning and AI,Banks,Montreal,Hugging Face,ai,1
+Machine Learning and AI,Banks,Montreal,LangChain,ai,1
+Machine Learning and AI,Banks,Montreal,Machine learning,ai,1
+Machine Learning and AI,Banks,Montreal,Matplotlib,data,1
+Machine Learning and AI,Banks,Montreal,Model evaluation,ai,1
+Machine Learning and AI,Banks,Montreal,Plotly,data,1
+Machine Learning and AI,Banks,Montreal,Problem solving,soft skills,1
+Machine Learning and AI,Banks,Montreal,PyTorch,ai,1
+Machine Learning and AI,Banks,Montreal,Python,languages,1
+Machine Learning and AI,Banks,Montreal,RAG,ai,1
+Machine Learning and AI,Banks,Montreal,SQL,languages,1
+Machine Learning and AI,Banks,Montreal,Seaborn,data,1
+Machine Learning and AI,Banks,Montreal,Spark,data,1
+Machine Learning and AI,Banks,Montreal,Transformers,ai,1
+Machine Learning and AI,Banks,Montreal,pandas,data,1
+Machine Learning and AI,Banks,Montreal,scikit-learn,ai,1
+Machine Learning and AI,Banks,Multiple cities,C#,languages,1
+Machine Learning and AI,Banks,Multiple cities,C++,languages,1
+Machine Learning and AI,Banks,Multiple cities,ETL and pipelines,data,1
+Machine Learning and AI,Banks,Multiple cities,Front-end development,practices,1
+Machine Learning and AI,Banks,Multiple cities,Hadoop,data,1
+Machine Learning and AI,Banks,Multiple cities,Java,languages,1
+Machine Learning and AI,Banks,Multiple cities,Machine learning,ai,1
+Machine Learning and AI,Banks,Multiple cities,Python,languages,1
+Machine Learning and AI,Banks,Multiple cities,Spark,data,1
+Machine Learning and AI,Banks,Toronto,Angular,frameworks,1
+Machine Learning and AI,Banks,Toronto,Data visualization,data,1
+Machine Learning and AI,Banks,Toronto,Generative AI,ai,1
+Machine Learning and AI,Banks,Toronto,Git,practices,1
+Machine Learning and AI,Banks,Toronto,JavaScript,languages,1
+Machine Learning and AI,Banks,Toronto,LLMs,ai,1
+Machine Learning and AI,Banks,Toronto,LangChain,ai,1
+Machine Learning and AI,Banks,Toronto,Python,languages,1
+Machine Learning and AI,Banks,Toronto,React,frameworks,1
+Machine Learning and AI,Banks,Toronto,Stakeholder management,soft skills,1
+Machine Learning and AI,Banks,Toronto,Vue,frameworks,1
+Machine Learning and AI,Banks,Toronto,Web development,practices,1
+Machine Learning and AI,Everyone else,Montreal,Code review,practices,1
+Machine Learning and AI,Everyone else,Montreal,Computer vision,ai,1
+Machine Learning and AI,Everyone else,Montreal,Deep learning,ai,1
+Machine Learning and AI,Everyone else,Montreal,ETL and pipelines,data,1
+Machine Learning and AI,Everyone else,Montreal,Forecasting,data,1
+Machine Learning and AI,Everyone else,Montreal,Git,practices,1
+Machine Learning and AI,Everyone else,Montreal,Machine learning,ai,1
+Machine Learning and AI,Everyone else,Montreal,NLP,ai,1
+Machine Learning and AI,Everyone else,Montreal,PyTorch,ai,1
+Machine Learning and AI,Everyone else,Montreal,Python,languages,1
+Machine Learning and AI,Everyone else,Montreal,Reinforcement learning,ai,1
+Machine Learning and AI,Everyone else,Montreal,Research,practices,1
+Machine Learning and AI,Everyone else,Montreal,Statistics,data,1
+Machine Learning and AI,Everyone else,Montreal,TensorFlow,ai,1
+Machine Learning and AI,Everyone else,Montreal,scikit-learn,ai,1
+Machine Learning and AI,Everyone else,Not stated,AI agents,ai,1
+Machine Learning and AI,Everyone else,Not stated,AWS,cloud,1
+Machine Learning and AI,Everyone else,Not stated,Azure,cloud,1
+Machine Learning and AI,Everyone else,Not stated,Generative AI,ai,1
+Machine Learning and AI,Everyone else,Not stated,Google Cloud,cloud,1
+Machine Learning and AI,Everyone else,Not stated,LLMs,ai,1
+Machine Learning and AI,Everyone else,Not stated,LangChain,ai,1
+Machine Learning and AI,Everyone else,Not stated,Machine learning,ai,1
+Machine Learning and AI,Everyone else,Not stated,Model evaluation,ai,1
+Machine Learning and AI,Everyone else,Not stated,PyTorch,ai,1
+Machine Learning and AI,Everyone else,Not stated,Python,languages,1
+Machine Learning and AI,Everyone else,Not stated,RAG,ai,1
+Machine Learning and AI,Everyone else,Not stated,Robotics,ai,1
+Machine Learning and AI,Everyone else,Not stated,Simulation,practices,1
+Machine Learning and AI,Everyone else,Not stated,Technical documentation,practices,1
+Machine Learning and AI,Everyone else,Not stated,TensorFlow,ai,1
+Machine Learning and AI,Everyone else,Not stated,scikit-learn,ai,1
+Machine Learning and AI,Everyone else,Waterloo,Computer vision,ai,1
+Machine Learning and AI,Everyone else,Waterloo,Data quality,data,1
+Machine Learning and AI,Everyone else,Waterloo,Hugging Face,ai,1
+Machine Learning and AI,Everyone else,Waterloo,Machine learning,ai,2
+Machine Learning and AI,Everyone else,Waterloo,Model evaluation,ai,1
+Machine Learning and AI,Everyone else,Waterloo,PyTorch,ai,1
+Machine Learning and AI,Everyone else,Waterloo,Robotics,ai,2
+Machine Learning and AI,Tech companies,Markham,AI agents,ai,4
+Machine Learning and AI,Tech companies,Markham,C++,languages,1
+Machine Learning and AI,Tech companies,Markham,Computer vision,ai,3
+Machine Learning and AI,Tech companies,Markham,Debugging,testing,1
+Machine Learning and AI,Tech companies,Markham,Deep learning,ai,5
+Machine Learning and AI,Tech companies,Markham,Fine-tuning,ai,1
+Machine Learning and AI,Tech companies,Markham,Git,practices,1
+Machine Learning and AI,Tech companies,Markham,Java,languages,1
+Machine Learning and AI,Tech companies,Markham,LLMs,ai,3
+Machine Learning and AI,Tech companies,Markham,Machine learning,ai,6
+Machine Learning and AI,Tech companies,Markham,Mobile development,practices,1
+Machine Learning and AI,Tech companies,Markham,Prompt engineering,ai,1
+Machine Learning and AI,Tech companies,Markham,PyTorch,ai,8
+Machine Learning and AI,Tech companies,Markham,Python,languages,10
+Machine Learning and AI,Tech companies,Markham,Reinforcement learning,ai,4
+Machine Learning and AI,Tech companies,Markham,Research,practices,5
+Machine Learning and AI,Tech companies,Markham,Robotics,ai,4
+Machine Learning and AI,Tech companies,Markham,Speech AI,ai,1
+Machine Learning and AI,Tech companies,Markham,TensorFlow,ai,1
+Machine Learning and AI,Tech companies,Markham,Transformers,ai,1
+Machine Learning and AI,Tech companies,Montreal,AI agents,ai,3
+Machine Learning and AI,Tech companies,Montreal,AI coding tools,ai,1
+Machine Learning and AI,Tech companies,Montreal,APIs,practices,1
+Machine Learning and AI,Tech companies,Montreal,Back-end development,practices,1
+Machine Learning and AI,Tech companies,Montreal,Computer vision,ai,1
+Machine Learning and AI,Tech companies,Montreal,Curiosity and learning,soft skills,1
+Machine Learning and AI,Tech companies,Montreal,Dashboards and reporting,data,1
+Machine Learning and AI,Tech companies,Montreal,Initiative,soft skills,1
+Machine Learning and AI,Tech companies,Montreal,LLMs,ai,3
+Machine Learning and AI,Tech companies,Montreal,Machine learning,ai,1
+Machine Learning and AI,Tech companies,Montreal,Model evaluation,ai,1
+Machine Learning and AI,Tech companies,Montreal,Python,languages,4
+Machine Learning and AI,Tech companies,Montreal,Reinforcement learning,ai,1
+Machine Learning and AI,Tech companies,Montreal,Research,practices,3
+Machine Learning and AI,Tech companies,Montreal,Robotics,ai,2
+Machine Learning and AI,Tech companies,Montreal,Speech AI,ai,1
+Machine Learning and AI,Tech companies,Montreal,Statistics,data,1
+Machine Learning and AI,Tech companies,Multiple cities,AI agents,ai,1
+Machine Learning and AI,Tech companies,Multiple cities,LLMs,ai,1
+Machine Learning and AI,Tech companies,Multiple cities,Machine learning,ai,1
+Machine Learning and AI,Tech companies,Multiple cities,Reinforcement learning,ai,1
+Machine Learning and AI,Tech companies,Multiple cities,Research,practices,1
+Machine Learning and AI,Tech companies,Other cities,AI agents,ai,1
+Machine Learning and AI,Tech companies,Other cities,Fine-tuning,ai,1
+Machine Learning and AI,Tech companies,Other cities,LLMs,ai,1
+Machine Learning and AI,Tech companies,Other cities,Robotics,ai,1
+Machine Learning and AI,Tech companies,Other cities,Simulation,practices,1
+Machine Learning and AI,Tech companies,Other cities,Transformers,ai,1
+Machine Learning and AI,Tech companies,Toronto,.NET,frameworks,1
+Machine Learning and AI,Tech companies,Toronto,AI agents,ai,3
+Machine Learning and AI,Tech companies,Toronto,APIs,practices,1
+Machine Learning and AI,Tech companies,Toronto,Azure,cloud,1
+Machine Learning and AI,Tech companies,Toronto,C#,languages,1
+Machine Learning and AI,Tech companies,Toronto,C++,languages,2
+Machine Learning and AI,Tech companies,Toronto,CUDA and GPU,ai,1
+Machine Learning and AI,Tech companies,Toronto,Communication,soft skills,4
+Machine Learning and AI,Tech companies,Toronto,Computer vision,ai,1
+Machine Learning and AI,Tech companies,Toronto,Data analysis,data,1
+Machine Learning and AI,Tech companies,Toronto,Debugging,testing,1
+Machine Learning and AI,Tech companies,Toronto,Deep learning,ai,1
+Machine Learning and AI,Tech companies,Toronto,Distributed systems,cloud,1
+Machine Learning and AI,Tech companies,Toronto,Fine-tuning,ai,1
+Machine Learning and AI,Tech companies,Toronto,Git,practices,1
+Machine Learning and AI,Tech companies,Toronto,Go,languages,1
+Machine Learning and AI,Tech companies,Toronto,LLMs,ai,3
+Machine Learning and AI,Tech companies,Toronto,Machine learning,ai,4
+Machine Learning and AI,Tech companies,Toronto,Model Context Protocol,ai,1
+Machine Learning and AI,Tech companies,Toronto,PyTorch,ai,1
+Machine Learning and AI,Tech companies,Toronto,Python,languages,4
+Machine Learning and AI,Tech companies,Toronto,REST APIs,practices,1
+Machine Learning and AI,Tech companies,Toronto,React,frameworks,1
+Machine Learning and AI,Tech companies,Toronto,Research,practices,2
+Machine Learning and AI,Tech companies,Toronto,Robotics,ai,1
+Machine Learning and AI,Tech companies,Toronto,Simulation,practices,1
+Machine Learning and AI,Tech companies,Toronto,Teamwork,soft skills,1
+Machine Learning and AI,Tech companies,Toronto,TensorFlow,ai,1
+Machine Learning and AI,Tech companies,Toronto,Transformers,ai,1
+Machine Learning and AI,Tech companies,Toronto,TypeScript,languages,1
+Machine Learning and AI,Tech companies,Toronto,scikit-learn,ai,1
+Machine Learning and AI,Tech companies,Vancouver,APIs,practices,1
+Machine Learning and AI,Tech companies,Vancouver,Deep learning,ai,1
+Machine Learning and AI,Tech companies,Vancouver,Docker,cloud,1
+Machine Learning and AI,Tech companies,Vancouver,Fine-tuning,ai,1
+Machine Learning and AI,Tech companies,Vancouver,Kubernetes,cloud,1
+Machine Learning and AI,Tech companies,Vancouver,LLMs,ai,2
+Machine Learning and AI,Tech companies,Vancouver,Machine learning,ai,4
+Machine Learning and AI,Tech companies,Vancouver,Microservices,practices,1
+Machine Learning and AI,Tech companies,Vancouver,PyTorch,ai,2
+Machine Learning and AI,Tech companies,Vancouver,Python,languages,2
+Machine Learning and AI,Tech companies,Vancouver,Reinforcement learning,ai,1
+Machine Learning and AI,Tech companies,Vancouver,Research,practices,1
+Machine Learning and AI,Tech companies,Waterloo,C,languages,1
+Machine Learning and AI,Tech companies,Waterloo,C++,languages,1
+Machine Learning and AI,Tech companies,Waterloo,Debugging,testing,1
+Machine Learning and AI,Tech companies,Waterloo,Git,practices,1
+Machine Learning and AI,Tech companies,Waterloo,Linux,cloud,1
+Machine Learning and AI,Tech companies,Waterloo,Model evaluation,ai,1
+Machine Learning and AI,Tech companies,Waterloo,Python,languages,1
+Other,Banks,Toronto,APIs,practices,1
+Other,Banks,Toronto,AWS,cloud,1
+Other,Banks,Toronto,Adaptability,soft skills,1
+Other,Banks,Toronto,Analytical thinking,soft skills,1
+Other,Banks,Toronto,Automation,practices,1
+Other,Banks,Toronto,Azure,cloud,1
+Other,Banks,Toronto,C,languages,1
+Other,Banks,Toronto,C#,languages,1
+Other,Banks,Toronto,C++,languages,1
+Other,Banks,Toronto,CI/CD,cloud,1
+Other,Banks,Toronto,CSS,languages,1
+Other,Banks,Toronto,Cloud (general),cloud,1
+Other,Banks,Toronto,Code review,practices,1
+Other,Banks,Toronto,Communication,soft skills,1
+Other,Banks,Toronto,Dashboards and reporting,data,1
+Other,Banks,Toronto,Data modelling,data,1
+Other,Banks,Toronto,Databricks,data,1
+Other,Banks,Toronto,ETL and pipelines,data,1
+Other,Banks,Toronto,Finance knowledge,practices,1
+Other,Banks,Toronto,Git,practices,1
+Other,Banks,Toronto,Google Cloud,cloud,1
+Other,Banks,Toronto,HTML,languages,1
+Other,Banks,Toronto,Initiative,soft skills,1
+Other,Banks,Toronto,Integration testing,testing,1
+Other,Banks,Toronto,Java,languages,1
+Other,Banks,Toronto,JavaScript,languages,1
+Other,Banks,Toronto,LLMs,ai,1
+Other,Banks,Toronto,Linux,cloud,1
+Other,Banks,Toronto,MLOps,ai,1
+Other,Banks,Toronto,Microsoft 365,practices,1
+Other,Banks,Toronto,Model Context Protocol,ai,1
+Other,Banks,Toronto,Model evaluation,ai,1
+Other,Banks,Toronto,MySQL,data,1
+Other,Banks,Toronto,NLP,ai,1
+Other,Banks,Toronto,Problem solving,soft skills,1
+Other,Banks,Toronto,Prompt engineering,ai,1
+Other,Banks,Toronto,Python,languages,2
+Other,Banks,Toronto,Relational databases,data,1
+Other,Banks,Toronto,Requirements gathering,practices,2
+Other,Banks,Toronto,SDLC,practices,1
+Other,Banks,Toronto,SQL,languages,1
+Other,Banks,Toronto,SQL Server,data,1
+Other,Banks,Toronto,Snowflake,data,1
+Other,Banks,Toronto,Stakeholder management,soft skills,2
+Other,Banks,Toronto,Teamwork,soft skills,2
+Other,Banks,Toronto,Teradata,data,1
+Other,Banks,Toronto,Windows,cloud,1
+Other,Banks,Toronto,pandas,data,1
+Other,Everyone else,Toronto,AI agents,ai,1
+Other,Everyone else,Toronto,Automation,practices,1
+Other,Everyone else,Toronto,Communication,soft skills,1
+Other,Everyone else,Toronto,Curiosity and learning,soft skills,1
+Other,Everyone else,Toronto,Initiative,soft skills,1
+Other,Everyone else,Toronto,Model Context Protocol,ai,1
+Other,Everyone else,Toronto,QA testing,testing,1
+Other,Everyone else,Toronto,Simulation,practices,1
+Other,Everyone else,Toronto,Teamwork,soft skills,1
+Other,Everyone else,Toronto,Technical documentation,practices,1
+QA Testing,Banks,Multiple cities,Automated testing,testing,1
+QA Testing,Banks,Multiple cities,Automation,practices,1
+QA Testing,Banks,Multiple cities,QA testing,testing,1
+QA Testing,Banks,Multiple cities,SQL,languages,1
+QA Testing,Banks,Multiple cities,Tableau,data,1
+QA Testing,Banks,Multiple cities,Test plans,testing,1
+QA Testing,Banks,Multiple cities,UiPath and RPA,frameworks,1
+QA Testing,Banks,Multiple cities,VBA,languages,1
+QA Testing,Tech companies,Toronto,AI agents,ai,1
+QA Testing,Tech companies,Toronto,Analytical thinking,soft skills,1
+QA Testing,Tech companies,Toronto,Attention to detail,soft skills,1
+QA Testing,Tech companies,Toronto,Automated testing,testing,1
+QA Testing,Tech companies,Toronto,Automation,practices,2
+QA Testing,Tech companies,Toronto,Communication,soft skills,2
+QA Testing,Tech companies,Toronto,Curiosity and learning,soft skills,1
+QA Testing,Tech companies,Toronto,Embedded systems,practices,1
+QA Testing,Tech companies,Toronto,Integration testing,testing,1
+QA Testing,Tech companies,Toronto,Machine learning,ai,1
+QA Testing,Tech companies,Toronto,NLP,ai,1
+QA Testing,Tech companies,Toronto,Process improvement,practices,1
+QA Testing,Tech companies,Toronto,Python,languages,1
+QA Testing,Tech companies,Toronto,QA testing,testing,3
+QA Testing,Tech companies,Toronto,Selenium,testing,1
+QA Testing,Tech companies,Toronto,Test plans,testing,2
+QA Testing,Tech companies,Toronto,pytest,testing,1
+Security,Banks,Toronto,Customer service,soft skills,1
+Security,Banks,Toronto,Cybersecurity,practices,1
+Security,Everyone else,Montreal,Cybersecurity,practices,2
+Security,Everyone else,Multiple cities,Analytical thinking,soft skills,1
+Security,Everyone else,Multiple cities,Business intelligence,data,1
+Security,Everyone else,Multiple cities,Communication,soft skills,1
+Security,Everyone else,Multiple cities,Curiosity and learning,soft skills,1
+Security,Everyone else,Multiple cities,Customer service,soft skills,1
+Security,Everyone else,Multiple cities,Dashboards and reporting,data,1
+Security,Everyone else,Multiple cities,Excel,data,1
+Security,Everyone else,Multiple cities,French,soft skills,1
+Security,Everyone else,Multiple cities,Microsoft 365,practices,1
+Security,Everyone else,Multiple cities,PowerPoint,practices,1
+Security,Everyone else,Multiple cities,Risk management,practices,1
+Security,Everyone else,Multiple cities,Teamwork,soft skills,1
+Security,Everyone else,Toronto,Agile,practices,1
+Security,Everyone else,Toronto,Analytical thinking,soft skills,1
+Security,Everyone else,Toronto,Automation,practices,1
+Security,Everyone else,Toronto,Communication,soft skills,2
+Security,Everyone else,Toronto,Compliance,practices,1
+Security,Everyone else,Toronto,Cybersecurity,practices,2
+Security,Everyone else,Toronto,Data analysis,data,1
+Security,Everyone else,Toronto,Initiative,soft skills,1
+Security,Everyone else,Toronto,Organization,soft skills,1
+Security,Everyone else,Toronto,Power BI,data,1
+Security,Everyone else,Toronto,Problem solving,soft skills,1
+Security,Everyone else,Toronto,Risk management,practices,1
+Security,Everyone else,Toronto,Security monitoring,practices,1
+Security,Everyone else,Toronto,Technical documentation,practices,1
+Security,Tech companies,Multiple cities,Cybersecurity,practices,1
+Security,Tech companies,Not stated,AI agents,ai,1
+Security,Tech companies,Not stated,Containers,cloud,1
+Security,Tech companies,Not stated,Docker,cloud,1
+Security,Tech companies,Not stated,Kubernetes,cloud,1
+Security,Tech companies,Not stated,LLMs,ai,1
+Security,Tech companies,Not stated,Linux,cloud,1
+Security,Tech companies,Not stated,Rust,languages,1
+Security,Tech companies,Not stated,Virtualization,cloud,1
+Software,Banks,Multiple cities,Agile,practices,1
+Software,Banks,Multiple cities,Angular,frameworks,1
+Software,Banks,Multiple cities,Attention to detail,soft skills,1
+Software,Banks,Multiple cities,Automation,practices,1
+Software,Banks,Multiple cities,C#,languages,1
+Software,Banks,Multiple cities,CSS,languages,1
+Software,Banks,Multiple cities,Code review,practices,1
+Software,Banks,Multiple cities,Communication,soft skills,1
+Software,Banks,Multiple cities,Compliance,practices,1
+Software,Banks,Multiple cities,Cybersecurity,practices,1
+Software,Banks,Multiple cities,Finance knowledge,practices,1
+Software,Banks,Multiple cities,HTML,languages,1
+Software,Banks,Multiple cities,Identity and access,practices,1
+Software,Banks,Multiple cities,Initiative,soft skills,1
+Software,Banks,Multiple cities,Java,languages,1
+Software,Banks,Multiple cities,JavaScript,languages,1
+Software,Banks,Multiple cities,Node.js,frameworks,1
+Software,Banks,Multiple cities,Problem solving,soft skills,1
+Software,Banks,Multiple cities,Python,languages,1
+Software,Banks,Multiple cities,QA testing,testing,1
+Software,Banks,Multiple cities,React,frameworks,1
+Software,Banks,Multiple cities,SDLC,practices,1
+Software,Banks,Multiple cities,SQL,languages,1
+Software,Banks,Multiple cities,ServiceNow,frameworks,1
+Software,Banks,Multiple cities,Spring,frameworks,1
+Software,Banks,Multiple cities,Stakeholder management,soft skills,1
+Software,Banks,Multiple cities,Technical documentation,practices,1
+Software,Banks,Multiple cities,Troubleshooting,practices,1
+Software,Banks,Multiple cities,Web development,practices,1
+Software,Banks,Not stated,APIs,practices,1
+Software,Banks,Not stated,Adaptability,soft skills,1
+Software,Banks,Not stated,Agile,practices,1
+Software,Banks,Not stated,Analytical thinking,soft skills,1
+Software,Banks,Not stated,Android development,frameworks,1
+Software,Banks,Not stated,Automation,practices,1
+Software,Banks,Not stated,Communication,soft skills,1
+Software,Banks,Not stated,Excel,data,1
+Software,Banks,Not stated,Full-stack development,practices,1
+Software,Banks,Not stated,Hadoop,data,1
+Software,Banks,Not stated,Initiative,soft skills,1
+Software,Banks,Not stated,Leadership,soft skills,1
+Software,Banks,Not stated,Microsoft 365,practices,1
+Software,Banks,Not stated,PowerPoint,practices,1
+Software,Banks,Not stated,Requirements gathering,practices,1
+Software,Banks,Not stated,SDLC,practices,1
+Software,Banks,Not stated,Teamwork,soft skills,1
+Software,Banks,Not stated,Test plans,testing,1
+Software,Banks,Not stated,Troubleshooting,practices,1
+Software,Banks,Not stated,Unit testing,testing,1
+Software,Banks,Not stated,iOS development,frameworks,1
+Software,Banks,Toronto,APIs,practices,6
+Software,Banks,Toronto,AWS,cloud,6
+Software,Banks,Toronto,Adaptability,soft skills,3
+Software,Banks,Toronto,Agile,practices,1
+Software,Banks,Toronto,Analytical thinking,soft skills,4
+Software,Banks,Toronto,Android development,frameworks,1
+Software,Banks,Toronto,Back-end development,practices,5
+Software,Banks,Toronto,Bash,languages,1
+Software,Banks,Toronto,C++,languages,1
+Software,Banks,Toronto,CI/CD,cloud,5
+Software,Banks,Toronto,CSS,languages,1
+Software,Banks,Toronto,Cloud (general),cloud,3
+Software,Banks,Toronto,Communication,soft skills,3
+Software,Banks,Toronto,Cybersecurity,practices,1
+Software,Banks,Toronto,Data structures and algorithms,practices,4
+Software,Banks,Toronto,Debugging,testing,4
+Software,Banks,Toronto,ETL and pipelines,data,1
+Software,Banks,Toronto,Excel,data,2
+Software,Banks,Toronto,Front-end development,practices,4
+Software,Banks,Toronto,Full-stack development,practices,5
+Software,Banks,Toronto,Git,practices,7
+Software,Banks,Toronto,Go,languages,4
+Software,Banks,Toronto,GraphQL,languages,1
+Software,Banks,Toronto,HTML,languages,1
+Software,Banks,Toronto,Identity and access,practices,4
+Software,Banks,Toronto,Initiative,soft skills,1
+Software,Banks,Toronto,JUnit,testing,1
+Software,Banks,Toronto,Java,languages,5
+Software,Banks,Toronto,JavaScript,languages,1
+Software,Banks,Toronto,Jenkins,cloud,6
+Software,Banks,Toronto,Kotlin,languages,1
+Software,Banks,Toronto,Leadership,soft skills,1
+Software,Banks,Toronto,Microservices,practices,8
+Software,Banks,Toronto,Microsoft 365,practices,1
+Software,Banks,Toronto,Mobile development,practices,1
+Software,Banks,Toronto,Monitoring,cloud,4
+Software,Banks,Toronto,Node.js,frameworks,4
+Software,Banks,Toronto,PostgreSQL,data,2
+Software,Banks,Toronto,PowerPoint,practices,1
+Software,Banks,Toronto,Problem solving,soft skills,3
+Software,Banks,Toronto,Python,languages,3
+Software,Banks,Toronto,QA testing,testing,2
+Software,Banks,Toronto,REST APIs,practices,1
+Software,Banks,Toronto,React,frameworks,3
+Software,Banks,Toronto,Requirements gathering,practices,6
+Software,Banks,Toronto,Risk management,practices,1
+Software,Banks,Toronto,SDLC,practices,5
+Software,Banks,Toronto,Spring,frameworks,1
+Software,Banks,Toronto,Swift,languages,1
+Software,Banks,Toronto,System design,practices,5
+Software,Banks,Toronto,Teamwork,soft skills,3
+Software,Banks,Toronto,Technical documentation,practices,1
+Software,Banks,Toronto,Test plans,testing,1
+Software,Banks,Toronto,Troubleshooting,practices,3
+Software,Banks,Toronto,Unit testing,testing,1
+Software,Banks,Toronto,Vue,frameworks,1
+Software,Banks,Toronto,Web development,practices,1
+Software,Banks,Toronto,iOS development,frameworks,1
+Software,Everyone else,Calgary,.NET,frameworks,1
+Software,Everyone else,Calgary,ABAP,languages,1
+Software,Everyone else,Calgary,AI agents,ai,1
+Software,Everyone else,Calgary,AI coding tools,ai,1
+Software,Everyone else,Calgary,Agile,practices,1
+Software,Everyone else,Calgary,ITIL,practices,1
+Software,Everyone else,Calgary,Object-oriented programming,practices,1
+Software,Everyone else,Calgary,REST APIs,practices,1
+Software,Everyone else,Calgary,Requirements gathering,practices,1
+Software,Everyone else,Calgary,SAP,frameworks,1
+Software,Everyone else,Calgary,SDLC,practices,1
+Software,Everyone else,Calgary,Troubleshooting,practices,1
+Software,Everyone else,Montreal,Adaptability,soft skills,1
+Software,Everyone else,Montreal,Automation,practices,1
+Software,Everyone else,Montreal,C++,languages,2
+Software,Everyone else,Montreal,Communication,soft skills,2
+Software,Everyone else,Montreal,ETL and pipelines,data,1
+Software,Everyone else,Montreal,Finance knowledge,practices,1
+Software,Everyone else,Montreal,French,soft skills,1
+Software,Everyone else,Montreal,Go,languages,1
+Software,Everyone else,Montreal,Java,languages,2
+Software,Everyone else,Montreal,Linux,cloud,2
+Software,Everyone else,Montreal,Object-oriented programming,practices,1
+Software,Everyone else,Montreal,Problem solving,soft skills,2
+Software,Everyone else,Montreal,Python,languages,2
+Software,Everyone else,Montreal,Relational databases,data,1
+Software,Everyone else,Montreal,Rust,languages,2
+Software,Everyone else,Montreal,SQL,languages,1
+Software,Everyone else,Multiple cities,AI agents,ai,2
+Software,Everyone else,Multiple cities,AI coding tools,ai,1
+Software,Everyone else,Multiple cities,APIs,practices,2
+Software,Everyone else,Multiple cities,AWS,cloud,1
+Software,Everyone else,Multiple cities,Adaptability,soft skills,1
+Software,Everyone else,Multiple cities,Analytical thinking,soft skills,1
+Software,Everyone else,Multiple cities,Automation,practices,2
+Software,Everyone else,Multiple cities,Azure,cloud,1
+Software,Everyone else,Multiple cities,CI/CD,cloud,1
+Software,Everyone else,Multiple cities,Cloud (general),cloud,1
+Software,Everyone else,Multiple cities,Communication,soft skills,3
+Software,Everyone else,Multiple cities,Compliance,practices,1
+Software,Everyone else,Multiple cities,Curiosity and learning,soft skills,2
+Software,Everyone else,Multiple cities,Customer service,soft skills,1
+Software,Everyone else,Multiple cities,Dashboards and reporting,data,1
+Software,Everyone else,Multiple cities,Data analysis,data,1
+Software,Everyone else,Multiple cities,Data modelling,data,1
+Software,Everyone else,Multiple cities,DevOps,cloud,1
+Software,Everyone else,Multiple cities,ETL and pipelines,data,1
+Software,Everyone else,Multiple cities,Excel,data,1
+Software,Everyone else,Multiple cities,Full-stack development,practices,1
+Software,Everyone else,Multiple cities,Google Cloud,cloud,1
+Software,Everyone else,Multiple cities,ITIL,practices,1
+Software,Everyone else,Multiple cities,Infrastructure as code,cloud,1
+Software,Everyone else,Multiple cities,Leadership,soft skills,1
+Software,Everyone else,Multiple cities,Machine learning,ai,1
+Software,Everyone else,Multiple cities,Microsoft 365,practices,1
+Software,Everyone else,Multiple cities,Model Context Protocol,ai,1
+Software,Everyone else,Multiple cities,Power BI,data,1
+Software,Everyone else,Multiple cities,PowerPoint,practices,1
+Software,Everyone else,Multiple cities,Problem solving,soft skills,1
+Software,Everyone else,Multiple cities,Project management,practices,1
+Software,Everyone else,Multiple cities,Requirements gathering,practices,1
+Software,Everyone else,Multiple cities,SDLC,practices,1
+Software,Everyone else,Multiple cities,SQL,languages,1
+Software,Everyone else,Multiple cities,ServiceNow,frameworks,1
+Software,Everyone else,Multiple cities,Teamwork,soft skills,2
+Software,Everyone else,Multiple cities,Technical documentation,practices,3
+Software,Everyone else,Multiple cities,UiPath and RPA,frameworks,1
+Software,Everyone else,Not stated,Adaptability,soft skills,1
+Software,Everyone else,Not stated,Automation,practices,1
+Software,Everyone else,Not stated,Azure,cloud,1
+Software,Everyone else,Not stated,Curiosity and learning,soft skills,1
+Software,Everyone else,Not stated,Debugging,testing,1
+Software,Everyone else,Not stated,Full-stack development,practices,1
+Software,Everyone else,Not stated,Next.js,frameworks,1
+Software,Everyone else,Not stated,PostgreSQL,data,1
+Software,Everyone else,Not stated,Python,languages,1
+Software,Everyone else,Not stated,React,frameworks,1
+Software,Everyone else,Not stated,Redis,data,1
+Software,Everyone else,Not stated,Stakeholder management,soft skills,1
+Software,Everyone else,Not stated,Troubleshooting,practices,1
+Software,Everyone else,Other cities,.NET,frameworks,4
+Software,Everyone else,Other cities,APIs,practices,2
+Software,Everyone else,Other cities,Adaptability,soft skills,2
+Software,Everyone else,Other cities,Agile,practices,3
+Software,Everyone else,Other cities,Angular,frameworks,1
+Software,Everyone else,Other cities,Attention to detail,soft skills,3
+Software,Everyone else,Other cities,Automation,practices,2
+Software,Everyone else,Other cities,Azure,cloud,3
+Software,Everyone else,Other cities,Back-end development,practices,2
+Software,Everyone else,Other cities,Bash,languages,1
+Software,Everyone else,Other cities,C,languages,2
+Software,Everyone else,Other cities,C#,languages,4
+Software,Everyone else,Other cities,C++,languages,3
+Software,Everyone else,Other cities,Cloud (general),cloud,1
+Software,Everyone else,Other cities,Code review,practices,2
+Software,Everyone else,Other cities,Communication,soft skills,5
+Software,Everyone else,Other cities,Compliance,practices,1
+Software,Everyone else,Other cities,Curiosity and learning,soft skills,2
+Software,Everyone else,Other cities,Cybersecurity,practices,1
+Software,Everyone else,Other cities,Data structures and algorithms,practices,1
+Software,Everyone else,Other cities,Debugging,testing,2
+Software,Everyone else,Other cities,DevOps,cloud,1
+Software,Everyone else,Other cities,Docker,cloud,1
+Software,Everyone else,Other cities,ETL and pipelines,data,1
+Software,Everyone else,Other cities,Embedded systems,practices,1
+Software,Everyone else,Other cities,Excel,data,1
+Software,Everyone else,Other cities,Front-end development,practices,1
+Software,Everyone else,Other cities,Git,practices,4
+Software,Everyone else,Other cities,Initiative,soft skills,2
+Software,Everyone else,Other cities,Integration testing,testing,1
+Software,Everyone else,Other cities,Java,languages,1
+Software,Everyone else,Other cities,JavaScript,languages,4
+Software,Everyone else,Other cities,Linux,cloud,2
+Software,Everyone else,Other cities,Microsoft 365,practices,1
+Software,Everyone else,Other cities,Networking,cloud,1
+Software,Everyone else,Other cities,Node.js,frameworks,1
+Software,Everyone else,Other cities,Object-oriented programming,practices,1
+Software,Everyone else,Other cities,Organization,soft skills,2
+Software,Everyone else,Other cities,Problem solving,soft skills,1
+Software,Everyone else,Other cities,Process improvement,practices,1
+Software,Everyone else,Other cities,Python,languages,3
+Software,Everyone else,Other cities,QA testing,testing,2
+Software,Everyone else,Other cities,Qt,frameworks,1
+Software,Everyone else,Other cities,React,frameworks,2
+Software,Everyone else,Other cities,SQL,languages,2
+Software,Everyone else,Other cities,SQL Server,data,1
+Software,Everyone else,Other cities,Teamwork,soft skills,3
+Software,Everyone else,Other cities,Technical documentation,practices,1
+Software,Everyone else,Other cities,Troubleshooting,practices,2
+Software,Everyone else,Other cities,TypeScript,languages,2
+Software,Everyone else,Other cities,Unit testing,testing,1
+Software,Everyone else,Other cities,VBA,languages,1
+Software,Everyone else,Other cities,Web development,practices,1
+Software,Everyone else,Other cities,Windows,cloud,2
+Software,Everyone else,Toronto,AWS,cloud,1
+Software,Everyone else,Toronto,Adaptability,soft skills,1
+Software,Everyone else,Toronto,Agile,practices,1
+Software,Everyone else,Toronto,Analytical thinking,soft skills,1
+Software,Everyone else,Toronto,Automated testing,testing,1
+Software,Everyone else,Toronto,Azure,cloud,1
+Software,Everyone else,Toronto,Back-end development,practices,1
+Software,Everyone else,Toronto,C,languages,1
+Software,Everyone else,Toronto,C++,languages,2
+Software,Everyone else,Toronto,CI/CD,cloud,1
+Software,Everyone else,Toronto,Cloud (general),cloud,1
+Software,Everyone else,Toronto,Code review,practices,2
+Software,Everyone else,Toronto,Communication,soft skills,2
+Software,Everyone else,Toronto,Dashboards and reporting,data,1
+Software,Everyone else,Toronto,Debugging,testing,1
+Software,Everyone else,Toronto,ETL and pipelines,data,1
+Software,Everyone else,Toronto,Embedded systems,practices,1
+Software,Everyone else,Toronto,Excel,data,1
+Software,Everyone else,Toronto,Finance knowledge,practices,2
+Software,Everyone else,Toronto,Front-end development,practices,1
+Software,Everyone else,Toronto,Generative AI,ai,1
+Software,Everyone else,Toronto,Git,practices,2
+Software,Everyone else,Toronto,HTML,languages,1
+Software,Everyone else,Toronto,Identity and access,practices,1
+Software,Everyone else,Toronto,Infrastructure as code,cloud,1
+Software,Everyone else,Toronto,Java,languages,2
+Software,Everyone else,Toronto,JavaScript,languages,2
+Software,Everyone else,Toronto,Leadership,soft skills,1
+Software,Everyone else,Toronto,Linux,cloud,1
+Software,Everyone else,Toronto,MATLAB,languages,1
+Software,Everyone else,Toronto,Networking,cloud,1
+Software,Everyone else,Toronto,NoSQL,data,1
+Software,Everyone else,Toronto,Node.js,frameworks,1
+Software,Everyone else,Toronto,NumPy,data,1
+Software,Everyone else,Toronto,Power BI,data,1
+Software,Everyone else,Toronto,Power Platform,frameworks,1
+Software,Everyone else,Toronto,PowerPoint,practices,1
+Software,Everyone else,Toronto,Problem solving,soft skills,1
+Software,Everyone else,Toronto,Project management,practices,1
+Software,Everyone else,Toronto,Python,languages,4
+Software,Everyone else,Toronto,R,languages,1
+Software,Everyone else,Toronto,RAG,ai,1
+Software,Everyone else,Toronto,React,frameworks,2
+Software,Everyone else,Toronto,Requirements gathering,practices,1
+Software,Everyone else,Toronto,Robotics,ai,1
+Software,Everyone else,Toronto,Rust,languages,1
+Software,Everyone else,Toronto,SDLC,practices,1
+Software,Everyone else,Toronto,SQL,languages,3
+Software,Everyone else,Toronto,Spark,data,1
+Software,Everyone else,Toronto,Statistics,data,1
+Software,Everyone else,Toronto,Teamwork,soft skills,2
+Software,Everyone else,Toronto,Technical documentation,practices,1
+Software,Everyone else,Toronto,Troubleshooting,practices,1
+Software,Everyone else,Toronto,TypeScript,languages,1
+Software,Everyone else,Toronto,pandas,data,1
+Software,Everyone else,Vancouver,APIs,practices,1
+Software,Everyone else,Vancouver,AWS,cloud,2
+Software,Everyone else,Vancouver,Analytical thinking,soft skills,1
+Software,Everyone else,Vancouver,Attention to detail,soft skills,1
+Software,Everyone else,Vancouver,Back-end development,practices,2
+Software,Everyone else,Vancouver,C++,languages,1
+Software,Everyone else,Vancouver,Communication,soft skills,2
+Software,Everyone else,Vancouver,Curiosity and learning,soft skills,2
+Software,Everyone else,Vancouver,Data modelling,data,1
+Software,Everyone else,Vancouver,Databricks,data,1
+Software,Everyone else,Vancouver,Debugging,testing,1
+Software,Everyone else,Vancouver,Django,frameworks,1
+Software,Everyone else,Vancouver,Embedded systems,practices,1
+Software,Everyone else,Vancouver,Front-end development,practices,1
+Software,Everyone else,Vancouver,Full-stack development,practices,2
+Software,Everyone else,Vancouver,Git,practices,1
+Software,Everyone else,Vancouver,Go,languages,1
+Software,Everyone else,Vancouver,Initiative,soft skills,1
+Software,Everyone else,Vancouver,JavaScript,languages,2
+Software,Everyone else,Vancouver,Linux,cloud,1
+Software,Everyone else,Vancouver,Python,languages,3
+Software,Everyone else,Vancouver,Qt,frameworks,1
+Software,Everyone else,Vancouver,R,languages,1
+Software,Everyone else,Vancouver,REST APIs,practices,1
+Software,Everyone else,Vancouver,React,frameworks,1
+Software,Everyone else,Vancouver,SQL,languages,1
+Software,Everyone else,Vancouver,Spark,data,1
+Software,Everyone else,Vancouver,System design,practices,1
+Software,Everyone else,Vancouver,Tailwind CSS,frameworks,1
+Software,Everyone else,Vancouver,Teamwork,soft skills,1
+Software,Everyone else,Vancouver,UI/UX design,practices,2
+Software,Everyone else,Vancouver,Unit testing,testing,1
+Software,Everyone else,Vancouver,Vue,frameworks,1
+Software,Everyone else,Vancouver,Web development,practices,1
+Software,Everyone else,Waterloo,C++,languages,1
+Software,Everyone else,Waterloo,Containers,cloud,1
+Software,Everyone else,Waterloo,Debugging,testing,1
+Software,Everyone else,Waterloo,Docker,cloud,1
+Software,Everyone else,Waterloo,Embedded systems,practices,1
+Software,Everyone else,Waterloo,Kubernetes,cloud,1
+Software,Everyone else,Waterloo,Linux,cloud,1
+Software,Everyone else,Waterloo,Python,languages,1
+Software,Everyone else,Waterloo,ROS,frameworks,1
+Software,Everyone else,Waterloo,Robotics,ai,1
+Software,Tech companies,Bedford,AI coding tools,ai,1
+Software,Tech companies,Bedford,APIs,practices,1
+Software,Tech companies,Bedford,Angular,frameworks,1
+Software,Tech companies,Bedford,Automation,practices,1
+Software,Tech companies,Bedford,Back-end development,practices,1
+Software,Tech companies,Bedford,C#,languages,1
+Software,Tech companies,Bedford,CI/CD,cloud,1
+Software,Tech companies,Bedford,Front-end development,practices,2
+Software,Tech companies,Bedford,Full-stack development,practices,1
+Software,Tech companies,Bedford,Java,languages,1
+Software,Tech companies,Bedford,JavaScript,languages,2
+Software,Tech companies,Bedford,Python,languages,1
+Software,Tech companies,Bedford,React,frameworks,1
+Software,Tech companies,Bedford,SAP,frameworks,1
+Software,Tech companies,Bedford,TypeScript,languages,2
+Software,Tech companies,Bedford,Vue,frameworks,1
+Software,Tech companies,Bedford,Web development,practices,1
+Software,Tech companies,Calgary,Git,practices,1
+Software,Tech companies,Calgary,Java,languages,1
+Software,Tech companies,Calgary,Python,languages,1
+Software,Tech companies,Montreal,AI coding tools,ai,1
+Software,Tech companies,Montreal,APIs,practices,1
+Software,Tech companies,Montreal,AWS,cloud,1
+Software,Tech companies,Montreal,Adaptability,soft skills,1
+Software,Tech companies,Montreal,Analytical thinking,soft skills,1
+Software,Tech companies,Montreal,Automated testing,testing,1
+Software,Tech companies,Montreal,Automation,practices,2
+Software,Tech companies,Montreal,Back-end development,practices,1
+Software,Tech companies,Montreal,C#,languages,1
+Software,Tech companies,Montreal,C++,languages,2
+Software,Tech companies,Montreal,Code review,practices,1
+Software,Tech companies,Montreal,Communication,soft skills,2
+Software,Tech companies,Montreal,Containers,cloud,1
+Software,Tech companies,Montreal,Curiosity and learning,soft skills,2
+Software,Tech companies,Montreal,Dashboards and reporting,data,1
+Software,Tech companies,Montreal,Data structures and algorithms,practices,1
+Software,Tech companies,Montreal,Debugging,testing,1
+Software,Tech companies,Montreal,Distributed systems,cloud,1
+Software,Tech companies,Montreal,French,soft skills,1
+Software,Tech companies,Montreal,Generative AI,ai,1
+Software,Tech companies,Montreal,Git,practices,1
+Software,Tech companies,Montreal,Go,languages,1
+Software,Tech companies,Montreal,Initiative,soft skills,1
+Software,Tech companies,Montreal,Integration testing,testing,1
+Software,Tech companies,Montreal,Java,languages,1
+Software,Tech companies,Montreal,Jira,practices,1
+Software,Tech companies,Montreal,Kotlin,languages,1
+Software,Tech companies,Montreal,LLMs,ai,2
+Software,Tech companies,Montreal,Leadership,soft skills,1
+Software,Tech companies,Montreal,Linux,cloud,1
+Software,Tech companies,Montreal,Next.js,frameworks,1
+Software,Tech companies,Montreal,Object-oriented programming,practices,1
+Software,Tech companies,Montreal,PostgreSQL,data,1
+Software,Tech companies,Montreal,Problem solving,soft skills,1
+Software,Tech companies,Montreal,Process improvement,practices,1
+Software,Tech companies,Montreal,Python,languages,3
+Software,Tech companies,Montreal,Rust,languages,1
+Software,Tech companies,Montreal,SDLC,practices,1
+Software,Tech companies,Montreal,SQL,languages,2
+Software,Tech companies,Montreal,Teamwork,soft skills,1
+Software,Tech companies,Montreal,Technical documentation,practices,1
+Software,Tech companies,Montreal,Test plans,testing,1
+Software,Tech companies,Montreal,Troubleshooting,practices,1
+Software,Tech companies,Montreal,TypeScript,languages,1
+Software,Tech companies,Multiple cities,AI agents,ai,1
+Software,Tech companies,Multiple cities,APIs,practices,2
+Software,Tech companies,Multiple cities,AWS,cloud,2
+Software,Tech companies,Multiple cities,Agile,practices,1
+Software,Tech companies,Multiple cities,Android development,frameworks,1
+Software,Tech companies,Multiple cities,Automated testing,testing,1
+Software,Tech companies,Multiple cities,Azure,cloud,1
+Software,Tech companies,Multiple cities,Back-end development,practices,1
+Software,Tech companies,Multiple cities,CI/CD,cloud,1
+Software,Tech companies,Multiple cities,Cloud (general),cloud,2
+Software,Tech companies,Multiple cities,Code review,practices,2
+Software,Tech companies,Multiple cities,Communication,soft skills,1
+Software,Tech companies,Multiple cities,Containers,cloud,1
+Software,Tech companies,Multiple cities,Curiosity and learning,soft skills,1
+Software,Tech companies,Multiple cities,Debugging,testing,1
+Software,Tech companies,Multiple cities,DevOps,cloud,1
+Software,Tech companies,Multiple cities,Docker,cloud,2
+Software,Tech companies,Multiple cities,French,soft skills,1
+Software,Tech companies,Multiple cities,Front-end development,practices,1
+Software,Tech companies,Multiple cities,Full-stack development,practices,1
+Software,Tech companies,Multiple cities,Generative AI,ai,1
+Software,Tech companies,Multiple cities,Git,practices,1
+Software,Tech companies,Multiple cities,Initiative,soft skills,1
+Software,Tech companies,Multiple cities,Java,languages,3
+Software,Tech companies,Multiple cities,JavaScript,languages,3
+Software,Tech companies,Multiple cities,Kotlin,languages,1
+Software,Tech companies,Multiple cities,Kubernetes,cloud,1
+Software,Tech companies,Multiple cities,Mobile development,practices,1
+Software,Tech companies,Multiple cities,PHP,languages,1
+Software,Tech companies,Multiple cities,Process improvement,practices,1
+Software,Tech companies,Multiple cities,Project management,practices,1
+Software,Tech companies,Multiple cities,Python,languages,3
+Software,Tech companies,Multiple cities,QA testing,testing,1
+Software,Tech companies,Multiple cities,REST APIs,practices,2
+Software,Tech companies,Multiple cities,React,frameworks,1
+Software,Tech companies,Multiple cities,React Native,frameworks,1
+Software,Tech companies,Multiple cities,Salesforce,frameworks,1
+Software,Tech companies,Multiple cities,Swift,languages,1
+Software,Tech companies,Multiple cities,Teamwork,soft skills,1
+Software,Tech companies,Multiple cities,TypeScript,languages,2
+Software,Tech companies,Multiple cities,Vue,frameworks,1
+Software,Tech companies,Multiple cities,Web development,practices,1
+Software,Tech companies,Not stated,.NET,frameworks,1
+Software,Tech companies,Not stated,AI agents,ai,3
+Software,Tech companies,Not stated,AI coding tools,ai,2
+Software,Tech companies,Not stated,APIs,practices,5
+Software,Tech companies,Not stated,AWS,cloud,3
+Software,Tech companies,Not stated,Adaptability,soft skills,4
+Software,Tech companies,Not stated,Agile,practices,1
+Software,Tech companies,Not stated,Analytical thinking,soft skills,2
+Software,Tech companies,Not stated,Android development,frameworks,1
+Software,Tech companies,Not stated,Automation,practices,2
+Software,Tech companies,Not stated,Azure,cloud,1
+Software,Tech companies,Not stated,Back-end development,practices,6
+Software,Tech companies,Not stated,C#,languages,1
+Software,Tech companies,Not stated,CI/CD,cloud,2
+Software,Tech companies,Not stated,Cloud (general),cloud,3
+Software,Tech companies,Not stated,Code review,practices,1
+Software,Tech companies,Not stated,Communication,soft skills,6
+Software,Tech companies,Not stated,Curiosity and learning,soft skills,5
+Software,Tech companies,Not stated,Data structures and algorithms,practices,2
+Software,Tech companies,Not stated,Debugging,testing,1
+Software,Tech companies,Not stated,Distributed systems,cloud,1
+Software,Tech companies,Not stated,Docker,cloud,1
+Software,Tech companies,Not stated,Front-end development,practices,3
+Software,Tech companies,Not stated,Full-stack development,practices,1
+Software,Tech companies,Not stated,Git,practices,2
+Software,Tech companies,Not stated,Go,languages,2
+Software,Tech companies,Not stated,Google Cloud,cloud,1
+Software,Tech companies,Not stated,Initiative,soft skills,3
+Software,Tech companies,Not stated,Java,languages,4
+Software,Tech companies,Not stated,JavaScript,languages,4
+Software,Tech companies,Not stated,Kotlin,languages,1
+Software,Tech companies,Not stated,Kubernetes,cloud,1
+Software,Tech companies,Not stated,LLMs,ai,4
+Software,Tech companies,Not stated,LangChain,ai,1
+Software,Tech companies,Not stated,Leadership,soft skills,3
+Software,Tech companies,Not stated,Machine learning,ai,3
+Software,Tech companies,Not stated,Model Context Protocol,ai,1
+Software,Tech companies,Not stated,Model evaluation,ai,2
+Software,Tech companies,Not stated,Monitoring,cloud,2
+Software,Tech companies,Not stated,MySQL,data,2
+Software,Tech companies,Not stated,NLP,ai,1
+Software,Tech companies,Not stated,Object-oriented programming,practices,1
+Software,Tech companies,Not stated,PostgreSQL,data,1
+Software,Tech companies,Not stated,Problem solving,soft skills,5
+Software,Tech companies,Not stated,Process improvement,practices,1
+Software,Tech companies,Not stated,Prompt engineering,ai,2
+Software,Tech companies,Not stated,Python,languages,5
+Software,Tech companies,Not stated,RAG,ai,2
+Software,Tech companies,Not stated,Redis,data,1
+Software,Tech companies,Not stated,Ruby,languages,2
+Software,Tech companies,Not stated,SQL,languages,1
+Software,Tech companies,Not stated,Scala,languages,1
+Software,Tech companies,Not stated,Stakeholder management,soft skills,3
+Software,Tech companies,Not stated,Swift,languages,1
+Software,Tech companies,Not stated,System design,practices,2
+Software,Tech companies,Not stated,Teamwork,soft skills,7
+Software,Tech companies,Not stated,Technical documentation,practices,1
+Software,Tech companies,Not stated,Troubleshooting,practices,1
+Software,Tech companies,Not stated,TypeScript,languages,3
+Software,Tech companies,Not stated,UI/UX design,practices,2
+Software,Tech companies,Not stated,Unity,frameworks,1
+Software,Tech companies,Not stated,Web development,practices,3
+Software,Tech companies,Not stated,iOS development,frameworks,1
+Software,Tech companies,Other cities,.NET,frameworks,1
+Software,Tech companies,Other cities,Agile,practices,1
+Software,Tech companies,Other cities,Analytical thinking,soft skills,1
+Software,Tech companies,Other cities,Automated testing,testing,1
+Software,Tech companies,Other cities,C#,languages,1
+Software,Tech companies,Other cities,C++,languages,1
+Software,Tech companies,Other cities,Cloud (general),cloud,1
+Software,Tech companies,Other cities,Code review,practices,1
+Software,Tech companies,Other cities,Communication,soft skills,1
+Software,Tech companies,Other cities,Data structures and algorithms,practices,1
+Software,Tech companies,Other cities,Distributed systems,cloud,1
+Software,Tech companies,Other cities,ETL and pipelines,data,1
+Software,Tech companies,Other cities,Generative AI,ai,1
+Software,Tech companies,Other cities,Hadoop,data,1
+Software,Tech companies,Other cities,Java,languages,2
+Software,Tech companies,Other cities,Kafka,data,1
+Software,Tech companies,Other cities,Kubernetes,cloud,1
+Software,Tech companies,Other cities,Microservices,practices,1
+Software,Tech companies,Other cities,Problem solving,soft skills,2
+Software,Tech companies,Other cities,Python,languages,1
+Software,Tech companies,Other cities,SDLC,practices,1
+Software,Tech companies,Other cities,SQL,languages,1
+Software,Tech companies,Other cities,SQL Server,data,1
+Software,Tech companies,Other cities,Scala,languages,1
+Software,Tech companies,Other cities,Spark,data,1
+Software,Tech companies,Other cities,Teamwork,soft skills,2
+Software,Tech companies,Other cities,Troubleshooting,practices,1
+Software,Tech companies,Toronto,.NET,frameworks,1
+Software,Tech companies,Toronto,AI agents,ai,4
+Software,Tech companies,Toronto,AI coding tools,ai,2
+Software,Tech companies,Toronto,APIs,practices,7
+Software,Tech companies,Toronto,AWS,cloud,4
+Software,Tech companies,Toronto,Agile,practices,3
+Software,Tech companies,Toronto,Analytical thinking,soft skills,2
+Software,Tech companies,Toronto,Android development,frameworks,1
+Software,Tech companies,Toronto,Angular,frameworks,1
+Software,Tech companies,Toronto,Automated testing,testing,2
+Software,Tech companies,Toronto,Automation,practices,1
+Software,Tech companies,Toronto,Back-end development,practices,6
+Software,Tech companies,Toronto,C,languages,1
+Software,Tech companies,Toronto,C#,languages,3
+Software,Tech companies,Toronto,C++,languages,4
+Software,Tech companies,Toronto,CI/CD,cloud,8
+Software,Tech companies,Toronto,CSS,languages,2
+Software,Tech companies,Toronto,CUDA and GPU,ai,3
+Software,Tech companies,Toronto,Cloud (general),cloud,5
+Software,Tech companies,Toronto,Code review,practices,8
+Software,Tech companies,Toronto,Communication,soft skills,6
+Software,Tech companies,Toronto,Computer vision,ai,2
+Software,Tech companies,Toronto,Containers,cloud,2
+Software,Tech companies,Toronto,Curiosity and learning,soft skills,6
+Software,Tech companies,Toronto,Cybersecurity,practices,1
+Software,Tech companies,Toronto,Data analysis,data,2
+Software,Tech companies,Toronto,Data structures and algorithms,practices,5
+Software,Tech companies,Toronto,Data visualization,data,2
+Software,Tech companies,Toronto,Data warehousing,data,1
+Software,Tech companies,Toronto,Debugging,testing,1
+Software,Tech companies,Toronto,Deep learning,ai,1
+Software,Tech companies,Toronto,DevOps,cloud,2
+Software,Tech companies,Toronto,Distributed systems,cloud,2
+Software,Tech companies,Toronto,Docker,cloud,1
+Software,Tech companies,Toronto,ETL and pipelines,data,3
+Software,Tech companies,Toronto,Front-end development,practices,3
+Software,Tech companies,Toronto,Full-stack development,practices,2
+Software,Tech companies,Toronto,Generative AI,ai,5
+Software,Tech companies,Toronto,Git,practices,7
+Software,Tech companies,Toronto,Go,languages,3
+Software,Tech companies,Toronto,Google Cloud,cloud,1
+Software,Tech companies,Toronto,HTML,languages,2
+Software,Tech companies,Toronto,Identity and access,practices,1
+Software,Tech companies,Toronto,Infrastructure as code,cloud,1
+Software,Tech companies,Toronto,Initiative,soft skills,2
+Software,Tech companies,Toronto,Integration testing,testing,2
+Software,Tech companies,Toronto,Java,languages,6
+Software,Tech companies,Toronto,JavaScript,languages,4
+Software,Tech companies,Toronto,Jest,testing,1
+Software,Tech companies,Toronto,Kotlin,languages,1
+Software,Tech companies,Toronto,LLMs,ai,4
+Software,Tech companies,Toronto,Linux,cloud,2
+Software,Tech companies,Toronto,Machine learning,ai,2
+Software,Tech companies,Toronto,Microservices,practices,2
+Software,Tech companies,Toronto,Mobile development,practices,3
+Software,Tech companies,Toronto,Model evaluation,ai,1
+Software,Tech companies,Toronto,Next.js,frameworks,1
+Software,Tech companies,Toronto,NoSQL,data,1
+Software,Tech companies,Toronto,Object-oriented programming,practices,5
+Software,Tech companies,Toronto,Performance testing,testing,1
+Software,Tech companies,Toronto,PostgreSQL,data,1
+Software,Tech companies,Toronto,Problem solving,soft skills,4
+Software,Tech companies,Toronto,Prompt engineering,ai,1
+Software,Tech companies,Toronto,Python,languages,10
+Software,Tech companies,Toronto,QA testing,testing,1
+Software,Tech companies,Toronto,RAG,ai,1
+Software,Tech companies,Toronto,REST APIs,practices,2
+Software,Tech companies,Toronto,React,frameworks,2
+Software,Tech companies,Toronto,Relational databases,data,1
+Software,Tech companies,Toronto,Research,practices,2
+Software,Tech companies,Toronto,Robotics,ai,1
+Software,Tech companies,Toronto,Ruby,languages,1
+Software,Tech companies,Toronto,Rust,languages,1
+Software,Tech companies,Toronto,SQL,languages,2
+Software,Tech companies,Toronto,Selenium,testing,1
+Software,Tech companies,Toronto,Serverless,cloud,2
+Software,Tech companies,Toronto,Stakeholder management,soft skills,1
+Software,Tech companies,Toronto,System design,practices,3
+Software,Tech companies,Toronto,Tailwind CSS,frameworks,1
+Software,Tech companies,Toronto,Teamwork,soft skills,5
+Software,Tech companies,Toronto,Technical documentation,practices,3
+Software,Tech companies,Toronto,Troubleshooting,practices,4
+Software,Tech companies,Toronto,TypeScript,languages,6
+Software,Tech companies,Toronto,UI/UX design,practices,1
+Software,Tech companies,Toronto,Unit testing,testing,2
+Software,Tech companies,Toronto,Unity,frameworks,1
+Software,Tech companies,Toronto,Unreal Engine,frameworks,1
+Software,Tech companies,Toronto,Web development,practices,3
+Software,Tech companies,Toronto,WebGL and 3D graphics,frameworks,1
+Software,Tech companies,Toronto,iOS development,frameworks,1
+Software,Tech companies,Vancouver,AWS,cloud,1
+Software,Tech companies,Vancouver,Automated testing,testing,1
+Software,Tech companies,Vancouver,Back-end development,practices,1
+Software,Tech companies,Vancouver,C++,languages,3
+Software,Tech companies,Vancouver,Cloud (general),cloud,1
+Software,Tech companies,Vancouver,Code review,practices,2
+Software,Tech companies,Vancouver,Communication,soft skills,1
+Software,Tech companies,Vancouver,Data modelling,data,1
+Software,Tech companies,Vancouver,Data structures and algorithms,practices,1
+Software,Tech companies,Vancouver,Debugging,testing,2
+Software,Tech companies,Vancouver,DevOps,cloud,1
+Software,Tech companies,Vancouver,Distributed systems,cloud,1
+Software,Tech companies,Vancouver,Embedded systems,practices,1
+Software,Tech companies,Vancouver,Git,practices,1
+Software,Tech companies,Vancouver,Go,languages,1
+Software,Tech companies,Vancouver,Java,languages,2
+Software,Tech companies,Vancouver,Kafka,data,1
+Software,Tech companies,Vancouver,Kotlin,languages,1
+Software,Tech companies,Vancouver,Machine learning,ai,1
+Software,Tech companies,Vancouver,Mobile development,practices,2
+Software,Tech companies,Vancouver,Problem solving,soft skills,1
+Software,Tech companies,Vancouver,Process improvement,practices,1
+Software,Tech companies,Vancouver,Python,languages,3
+Software,Tech companies,Vancouver,React,frameworks,1
+Software,Tech companies,Vancouver,Redis,data,1
+Software,Tech companies,Vancouver,Teamwork,soft skills,2
+Software,Tech companies,Vancouver,UI/UX design,practices,1

@@ -1,0 +1,196 @@
+skill,category,postings,banks_pct,tech_pct,other_pct,bank_ratio
+Python,languages,115.0,48.3,54.6,35.1,1.04
+Communication,soft skills,72.0,30.0,25.9,33.8,1.03
+SQL,languages,55.0,36.7,13.0,24.7,2.06
+Automation,practices,46.0,28.3,13.9,18.2,1.81
+Teamwork,soft skills,45.0,15.0,17.6,22.1,0.77
+Machine learning,ai,43.0,15.0,24.1,10.4,0.82
+Git,practices,42.0,20.0,17.6,14.3,1.23
+Java,languages,39.0,15.0,22.2,7.8,0.92
+APIs,practices,33.0,15.0,17.6,6.5,1.16
+Technical documentation,practices,33.0,13.3,7.4,22.1,0.99
+AI agents,ai,31.0,5.0,20.4,7.8,0.33
+ETL and pipelines,data,31.0,20.0,8.3,13.0,1.95
+Dashboards and reporting,data,30.0,23.3,4.6,14.3,2.7
+AWS,cloud,29.0,16.7,12.0,7.8,1.62
+Analytical thinking,soft skills,29.0,18.3,6.5,14.3,1.88
+LLMs,ai,29.0,6.7,22.2,1.3,0.49
+Curiosity and learning,soft skills,28.0,0.0,15.7,14.3,0.0
+JavaScript,languages,28.0,6.7,12.0,14.3,0.51
+Troubleshooting,practices,28.0,10.0,9.3,15.6,0.84
+Back-end development,practices,27.0,8.3,15.7,6.5,0.7
+Problem solving,soft skills,27.0,10.0,12.0,10.4,0.88
+C++,languages,26.0,5.0,13.0,11.7,0.4
+Excel,data,26.0,21.7,0.0,16.9,3.08
+Requirements gathering,practices,26.0,28.3,0.9,10.4,5.82
+Code review,practices,25.0,5.0,13.9,9.1,0.42
+Agile,practices,24.0,16.7,6.5,9.1,2.2
+Microsoft 365,practices,24.0,15.0,0.9,18.2,1.85
+Cloud (general),cloud,23.0,6.7,12.0,7.8,0.65
+Data analysis,data,23.0,16.7,5.6,9.1,2.37
+CI/CD,cloud,22.0,10.0,13.0,2.6,1.16
+Linux,cloud,21.0,6.7,7.4,11.7,0.73
+Power BI,data,21.0,15.0,0.0,15.6,2.31
+Debugging,testing,20.0,6.7,9.3,7.8,0.77
+Initiative,soft skills,19.0,6.7,7.4,9.1,0.82
+Stakeholder management,soft skills,19.0,16.7,4.6,5.2,3.43
+Front-end development,practices,18.0,8.3,8.3,5.2,1.19
+TypeScript,languages,18.0,0.0,13.9,3.9,0.0
+React,frameworks,17.0,8.3,5.6,7.8,1.28
+Adaptability,soft skills,16.0,8.3,4.6,7.8,1.4
+Azure,cloud,16.0,1.7,2.8,15.6,0.21
+Data quality,data,16.0,10.0,1.9,10.4,1.85
+Data structures and algorithms,practices,16.0,6.7,10.2,1.3,1.03
+PyTorch,ai,16.0,1.7,11.1,3.9,0.21
+SDLC,practices,16.0,16.7,1.9,5.2,5.14
+C#,languages,15.0,5.0,7.4,5.2,0.77
+Full-stack development,practices,15.0,10.0,4.6,5.2,2.06
+Generative AI,ai,15.0,5.0,8.3,3.9,0.77
+Research,practices,15.0,0.0,13.0,1.3,0.0
+Data visualization,data,14.0,13.3,1.9,5.2,4.11
+Go,languages,14.0,6.7,7.4,2.6,1.23
+PowerPoint,practices,14.0,13.3,0.9,6.5,4.11
+R,languages,14.0,11.7,0.9,7.8,3.08
+Robotics,ai,14.0,0.0,8.3,6.5,0.0
+Tableau,data,14.0,20.0,0.9,1.3,18.5
+QA testing,testing,13.0,6.7,4.6,5.2,1.37
+Statistics,data,13.0,8.3,1.9,7.8,1.93
+Web development,practices,13.0,5.0,7.4,2.6,0.93
+Microservices,practices,12.0,13.3,3.7,0.0,6.17
+Process improvement,practices,12.0,5.0,5.6,3.9,1.03
+Attention to detail,soft skills,11.0,3.3,0.9,10.4,0.69
+Automated testing,testing,11.0,3.3,7.4,1.3,0.69
+Cybersecurity,practices,11.0,5.0,1.9,7.8,1.16
+System design,practices,11.0,8.3,4.6,1.3,2.57
+Technical support,practices,11.0,0.0,1.9,11.7,0.0
+Test plans,testing,11.0,11.7,2.8,1.3,5.4
+Windows,cloud,11.0,1.7,0.9,11.7,0.31
+.NET,frameworks,10.0,1.7,3.7,6.5,0.34
+AI coding tools,ai,10.0,1.7,6.5,2.6,0.34
+Deep learning,ai,10.0,1.7,7.4,1.3,0.34
+Docker,cloud,10.0,0.0,7.4,2.6,0.0
+Identity and access,practices,10.0,8.3,1.9,3.9,3.08
+Kubernetes,cloud,10.0,1.7,6.5,2.6,0.34
+Monitoring,cloud,10.0,10.0,1.9,2.6,4.63
+Object-oriented programming,practices,10.0,0.0,6.5,3.9,0.0
+Computer vision,ai,9.0,0.0,6.5,2.6,0.0
+DevOps,cloud,9.0,0.0,6.5,2.6,0.0
+French,soft skills,9.0,1.7,1.9,7.8,0.39
+Model evaluation,ai,9.0,3.3,4.6,2.6,0.88
+Business intelligence,data,8.0,5.0,0.0,6.5,1.85
+Data cleaning,data,8.0,11.7,0.0,1.3,21.58
+Data modelling,data,8.0,5.0,1.9,3.9,1.85
+Leadership,soft skills,8.0,3.3,3.7,2.6,1.03
+Mobile development,practices,8.0,1.7,6.5,0.0,0.44
+REST APIs,practices,8.0,1.7,4.6,2.6,0.44
+Reinforcement learning,ai,8.0,0.0,6.5,1.3,0.0
+Bash,languages,7.0,3.3,1.9,3.9,1.23
+Containers,cloud,7.0,0.0,5.6,1.3,0.0
+Customer service,soft skills,7.0,3.3,0.0,6.5,1.23
+Data warehousing,data,7.0,10.0,0.9,0.0,18.5
+Distributed systems,cloud,7.0,0.0,6.5,0.0,0.0
+Finance knowledge,practices,7.0,5.0,0.0,5.2,2.31
+Node.js,frameworks,7.0,8.3,0.0,2.6,7.71
+PostgreSQL,data,7.0,5.0,2.8,1.3,2.31
+RAG,ai,7.0,1.7,3.7,2.6,0.51
+Risk management,practices,7.0,8.3,0.0,2.6,7.71
+Unit testing,testing,7.0,5.0,1.9,2.6,2.31
+VBA,languages,7.0,8.3,0.0,2.6,7.71
+C,languages,6.0,1.7,1.9,3.9,0.62
+Compliance,practices,6.0,3.3,0.0,5.2,1.54
+Embedded systems,practices,6.0,0.0,1.9,5.2,0.0
+Google Cloud,cloud,6.0,1.7,2.8,2.6,0.62
+HTML,languages,6.0,5.0,1.9,1.3,3.08
+Integration testing,testing,6.0,1.7,3.7,1.3,0.62
+Jenkins,cloud,6.0,10.0,0.0,0.0,
+Kotlin,languages,6.0,1.7,4.6,0.0,0.62
+LangChain,ai,6.0,3.3,2.8,1.3,1.54
+NLP,ai,6.0,3.3,1.9,2.6,1.54
+Organization,soft skills,6.0,0.0,0.0,7.8,0.0
+Prompt engineering,ai,6.0,3.3,3.7,0.0,1.54
+Rust,languages,6.0,0.0,2.8,3.9,0.0
+SharePoint,frameworks,6.0,0.0,0.0,7.8,0.0
+Spark,data,6.0,5.0,0.9,2.6,3.08
+UI/UX design,practices,6.0,0.0,3.7,2.6,0.0
+scikit-learn,ai,6.0,1.7,1.9,3.9,0.62
+Android development,frameworks,5.0,3.3,2.8,0.0,2.06
+Angular,frameworks,5.0,3.3,1.9,1.3,2.06
+CSS,languages,5.0,5.0,1.9,0.0,4.63
+Hadoop,data,5.0,6.7,0.9,0.0,12.33
+Model Context Protocol,ai,5.0,1.7,1.9,2.6,0.77
+Networking,cloud,5.0,0.0,0.0,6.5,0.0
+Project management,practices,5.0,1.7,0.9,3.9,0.77
+Relational databases,data,5.0,3.3,0.9,2.6,2.06
+SAS,languages,5.0,8.3,0.0,0.0,
+Scala,languages,5.0,0.0,3.7,1.3,0.0
+Snowflake,data,5.0,5.0,0.9,1.3,4.63
+TensorFlow,ai,5.0,0.0,2.8,2.6,0.0
+Vue,frameworks,5.0,3.3,1.9,1.3,2.06
+iOS development,frameworks,5.0,3.3,1.9,1.3,2.06
+pandas,data,5.0,3.3,0.9,2.6,2.06
+CUDA and GPU,ai,4.0,0.0,3.7,0.0,0.0
+Databricks,data,4.0,1.7,0.9,2.6,1.03
+Fine-tuning,ai,4.0,0.0,3.7,0.0,0.0
+Forecasting,data,4.0,1.7,0.0,3.9,1.03
+Infrastructure as code,cloud,4.0,0.0,1.9,2.6,0.0
+Jira,practices,4.0,1.7,1.9,1.3,1.03
+MySQL,data,4.0,3.3,1.9,0.0,3.08
+PowerShell,languages,4.0,0.0,0.9,3.9,0.0
+SAP,frameworks,4.0,0.0,0.9,3.9,0.0
+SQL Server,data,4.0,3.3,0.9,1.3,3.08
+Simulation,practices,4.0,0.0,1.9,2.6,0.0
+Transformers,ai,4.0,1.7,2.8,0.0,1.03
+UiPath and RPA,frameworks,4.0,3.3,0.9,1.3,3.08
+ITIL,practices,3.0,0.0,0.0,3.9,0.0
+Kafka,data,3.0,0.0,1.9,1.3,0.0
+Next.js,frameworks,3.0,0.0,1.9,1.3,0.0
+NumPy,data,3.0,0.0,1.9,1.3,0.0
+Oracle,data,3.0,1.7,0.9,1.3,1.54
+Redis,data,3.0,0.0,1.9,1.3,0.0
+Ruby,languages,3.0,0.0,2.8,0.0,0.0
+Salesforce,frameworks,3.0,3.3,0.9,0.0,6.17
+ServiceNow,frameworks,3.0,1.7,0.0,2.6,1.54
+Swift,languages,3.0,1.7,1.9,0.0,1.54
+User acceptance testing,testing,3.0,0.0,0.0,3.9,0.0
+A/B testing,data,2.0,0.0,1.9,0.0,0.0
+Data governance,data,2.0,1.7,0.0,1.3,3.08
+Hugging Face,ai,2.0,1.7,0.0,1.3,3.08
+MATLAB,languages,2.0,1.7,0.0,1.3,3.08
+NoSQL,data,2.0,0.0,0.9,1.3,0.0
+Power Apps,frameworks,2.0,0.0,0.0,2.6,0.0
+Qt,frameworks,2.0,0.0,0.0,2.6,0.0
+Selenium,testing,2.0,0.0,1.9,0.0,0.0
+Serverless,cloud,2.0,0.0,1.9,0.0,0.0
+Speech AI,ai,2.0,0.0,1.9,0.0,0.0
+Spring,frameworks,2.0,3.3,0.0,0.0,
+Tailwind CSS,frameworks,2.0,0.0,0.9,1.3,0.0
+Terraform,cloud,2.0,0.0,1.9,0.0,0.0
+Unity,frameworks,2.0,0.0,1.9,0.0,0.0
+Virtualization,cloud,2.0,0.0,0.9,1.3,0.0
+dbt,data,2.0,1.7,0.9,0.0,3.08
+ABAP,languages,1.0,0.0,0.0,1.3,0.0
+Confluence,practices,1.0,0.0,0.0,1.3,0.0
+Django,frameworks,1.0,0.0,0.0,1.3,0.0
+Flask,frameworks,1.0,0.0,0.0,1.3,0.0
+GIS,data,1.0,0.0,0.0,1.3,0.0
+GraphQL,languages,1.0,1.7,0.0,0.0,
+JUnit,testing,1.0,1.7,0.0,0.0,
+Jest,testing,1.0,0.0,0.9,0.0,0.0
+Looker,data,1.0,0.0,0.0,1.3,0.0
+MLOps,ai,1.0,1.7,0.0,0.0,
+Matplotlib,data,1.0,1.7,0.0,0.0,
+Microsoft Copilot,ai,1.0,0.0,0.0,1.3,0.0
+PHP,languages,1.0,0.0,0.9,0.0,0.0
+Performance testing,testing,1.0,0.0,0.9,0.0,0.0
+Plotly,data,1.0,1.7,0.0,0.0,
+Power Automate,frameworks,1.0,1.7,0.0,0.0,
+Power Platform,frameworks,1.0,0.0,0.0,1.3,0.0
+Qlik,data,1.0,1.7,0.0,0.0,
+ROS,frameworks,1.0,0.0,0.0,1.3,0.0
+React Native,frameworks,1.0,0.0,0.9,0.0,0.0
+Seaborn,data,1.0,1.7,0.0,0.0,
+Security monitoring,practices,1.0,0.0,0.0,1.3,0.0
+Teradata,data,1.0,1.7,0.0,0.0,
+Unreal Engine,frameworks,1.0,0.0,0.9,0.0,0.0
+WebGL and 3D graphics,frameworks,1.0,0.0,0.9,0.0,0.0
+pytest,testing,1.0,0.0,0.9,0.0,0.0

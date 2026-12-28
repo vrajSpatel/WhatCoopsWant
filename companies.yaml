@@ -1,0 +1,27 @@
+# Different spellings of one employer (matched on the start of the name).
+aliases:
+  RBC: [RBC, Royal Bank]
+  BMO: [BMO, Bank of Montreal]
+  La Caisse (CDPQ): [La Caisse, CDPQ]
+  Huawei: [Huawei]
+  Rockwell Automation: [Rockwell, OTTO Motors]
+  Rivian and VW Group Technologies: [Rivian]
+  Cresta: [Cresta]
+  Trane (BrainBox AI): [Trane, BrainBox]
+  NVIDIA: [NVIDIA]
+  Lyft: [Lyft]
+  Veeda AI: [Veeda]
+  CCL: [CCL, Connor]
+  Soucy: [Soucy]
+  Deloitte: [Deloitte]
+
+# Anything not listed counts as "Everyone else".
+types:
+  Banks: [RBC, BMO, Scotiabank, National Bank, Capital One, Citi, BNP Paribas]
+  Tech companies: [
+    Acceldata, AlayaCare, Amazon, Asana, Astera Labs, Autodesk, Beenox, Brim Financial, Cresta,
+    DFX5, Decoda Health, Demonware, DoorDash, ecobee, Global Relay, Google, Hewlett Packard Enterprise,
+    Huawei, IBM, InstaLILY, Interact Health PRO, Jonas Software, Larpy, Lumeto, Lyft, Mira AI, Mirego,
+    NVIDIA, Peripheral Labs, Physical Reasoning, Plurilock, Proofpoint, Qualcomm, Rivian, SSI, Seequent,
+    ShyftLabs, Stripe, Superhuman, TELUS Digital, Teachworks, Trane (BrainBox AI), Uber, UpCredit,
+    Veeda AI, Waabi, Workday, World Mechanics, Zynga]
